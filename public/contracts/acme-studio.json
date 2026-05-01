@@ -1,0 +1,718 @@
+{
+  "success": true,
+  "engine_version": "5.0.0",
+  "schema_version": "3.1.0",
+  "analyzed_at": "2026-04-12T09:00:00.000Z",
+  "contract_id": "cont_acme_studio_2026q2",
+  "detection": {
+    "is_contract": true,
+    "confidence": 96,
+    "document_type": "design_services_agreement",
+    "rejection_reason": null,
+    "contract_elements_found": {
+      "has_parties": true,
+      "has_obligations": true,
+      "has_payment_terms": true,
+      "has_signature_blocks": true,
+      "has_legal_language": true
+    }
+  },
+  "extraction": {
+    "parties": [
+      {
+        "name": "Acme Holdings Inc.",
+        "role": "Client",
+        "email": "ops@acmeholdings.com",
+        "phone": "+1 415 555 0142",
+        "address": "San Francisco, United States",
+        "signatory": true,
+        "signature_date": "2026-04-01",
+        "authorized_signatory": "Dana Reyes",
+        "entity_type": "company",
+        "source_excerpt": "Acme Holdings Inc., a Delaware corporation (\"Client\")"
+      },
+      {
+        "name": "Studio North LLC",
+        "role": "Service Provider",
+        "email": "hello@studionorth.co",
+        "phone": "+1 415 555 0199",
+        "address": "Brooklyn, United States",
+        "signatory": true,
+        "signature_date": "2026-04-01",
+        "authorized_signatory": "Maya Okafor",
+        "entity_type": "company",
+        "source_excerpt": "Studio North LLC, a New York limited liability company (\"Service Provider\")"
+      }
+    ],
+
+    "financial": {
+      "total_value": 80000,
+      "total_value_source": "$80,000 USD for the brand-refresh engagement.",
+      "currency": "USD",
+      "currency_inferred": false,
+      "currency_source": "$80,000 USD",
+      "payment_structure": "milestone",
+      "payment_schedule": [
+        {
+          "id": "payment_1",
+          "amount": "$20,000",
+          "amount_numeric": 20000,
+          "percentage": "25%",
+          "due_date": "2026-04-08",
+          "trigger": "Contract execution",
+          "type": "deposit",
+          "linked_deliverables": [],
+          "source_excerpt": "25% deposit due upon execution.",
+          "flags": []
+        },
+        {
+          "id": "payment_2",
+          "amount": "$24,000",
+          "amount_numeric": 24000,
+          "percentage": "30%",
+          "due_date": "2026-05-09",
+          "trigger": "Discovery phase complete",
+          "type": "milestone",
+          "linked_deliverables": ["deliverable_1"],
+          "source_excerpt": "30% upon Client acceptance of discovery deliverables.",
+          "flags": []
+        },
+        {
+          "id": "payment_3",
+          "amount": "$20,000",
+          "amount_numeric": 20000,
+          "percentage": "25%",
+          "due_date": "2026-06-13",
+          "trigger": "Brand system delivered",
+          "type": "milestone",
+          "linked_deliverables": ["deliverable_2"],
+          "source_excerpt": "25% upon delivery of brand system.",
+          "flags": []
+        },
+        {
+          "id": "payment_4",
+          "amount": "$16,000",
+          "amount_numeric": 16000,
+          "percentage": "20%",
+          "due_date": "2026-07-04",
+          "trigger": "Final asset handoff",
+          "type": "final",
+          "linked_deliverables": ["deliverable_3"],
+          "source_excerpt": "20% upon final asset handoff.",
+          "flags": []
+        }
+      ],
+      "payment_terms": "Net 14",
+      "payment_terms_note": "Each invoice is due within 14 days of issuance. Statutory late interest applies thereafter.",
+      "payment_method": "ach",
+      "payment_details": {
+        "account_name": "Studio North LLC",
+        "account_number": "9871230045",
+        "bank_name": "First Republic Bank"
+      },
+      "late_penalties": "1.5% per month",
+      "late_penalties_source": "1.5% monthly interest on overdue balances per Section 5.3.",
+      "expenses": null,
+      "invoice_reference": "ACME-001",
+      "fee_structure_note": "Fixed-fee engagement with milestone-based payments."
+    },
+
+    "clauses": {
+      "clauses": [
+        {
+          "type": "termination",
+          "title": "Termination for Convenience",
+          "content": "Either party may terminate with 30 days' written notice. Pro-rata payment for completed work plus 15% kill fee.",
+          "source_excerpt": "Either Party may terminate this Agreement upon thirty (30) days' written notice. Upon such termination, the Service Provider shall be entitled to pro-rata compensation for completed work plus an additional 15% of the remaining engagement value as a kill fee.",
+          "implications": "Strong protection. The kill fee discourages frivolous termination and keeps the Service Provider whole on partially completed work."
+        },
+        {
+          "type": "ip_ownership",
+          "title": "Intellectual Property",
+          "content": "All deliverables transfer to Client on receipt of full payment. Service Provider retains portfolio rights.",
+          "source_excerpt": "Upon receipt of full payment, all intellectual property rights in the deliverables shall transfer to Client. Service Provider retains the right to display the work in its portfolio for promotional purposes.",
+          "implications": "Standard. IP conditional on full payment is the strongest protection a service provider has."
+        },
+        {
+          "type": "confidentiality",
+          "title": "Confidentiality",
+          "content": "Mutual NDA covering all proprietary information. 3-year tail post-termination.",
+          "source_excerpt": "Both Parties agree to maintain confidentiality for a period of three (3) years following termination of this Agreement.",
+          "implications": "Reasonable and balanced."
+        },
+        {
+          "type": "liability",
+          "title": "Limitation of Liability",
+          "content": "Total liability capped at engagement value. No consequential damages.",
+          "source_excerpt": "Total aggregate liability under this Agreement shall not exceed the total fees paid by Client. Neither Party shall be liable for indirect, incidental, or consequential damages.",
+          "implications": "Standard cap. Industry-norm protection."
+        },
+        {
+          "type": "warranties",
+          "title": "Service Provider Warranties",
+          "content": "Professional workmanship; non-infringement of third-party IP.",
+          "source_excerpt": "Service Provider warrants that services will be performed in a professional and workmanlike manner and that deliverables will not infringe upon third-party intellectual property.",
+          "implications": "Standard warranties. Ensure all assets used in the brand are properly licensed."
+        },
+        {
+          "type": "dispute_resolution",
+          "title": "Governing Law and Disputes",
+          "content": "Governed by California law. Disputes resolved by binding arbitration in San Francisco.",
+          "source_excerpt": "This Agreement shall be governed by and construed in accordance with the laws of the State of California. Any dispute arising hereunder shall be resolved by binding arbitration administered by JAMS in San Francisco.",
+          "implications": "JAMS arbitration is faster and cheaper than traditional litigation but still costly for sub-$20K disputes."
+        }
+      ],
+      "governing_law": "California",
+      "governing_law_source": "Governed by the laws of the State of California.",
+      "jurisdiction": "San Francisco, California",
+      "dispute_resolution_method": "arbitration"
+    },
+
+    "timeline": {
+      "effective_date": "2026-04-01",
+      "effective_date_source": "Agreement effective as of April 1, 2026.",
+      "start_date": "2026-04-08",
+      "start_date_source": "Work shall commence on April 8, 2026.",
+      "end_date": "2026-07-04",
+      "end_date_source": "Final delivery on or before July 4, 2026.",
+      "duration": "13 weeks",
+      "duration_source": "13-week engagement.",
+      "duration_note": null,
+      "renewal_terms": null,
+      "milestones": [
+        {
+          "id": "milestone_1",
+          "name": "Project kickoff",
+          "date": "2026-04-08",
+          "date_source": "explicit",
+          "source_excerpt": "Work shall commence on April 8, 2026.",
+          "description": "Discovery begins.",
+          "type": "start"
+        },
+        {
+          "id": "milestone_2",
+          "name": "Discovery acceptance",
+          "date": "2026-05-09",
+          "date_source": "explicit",
+          "source_excerpt": "Discovery phase complete by May 9, 2026.",
+          "description": "Client signs off on discovery deliverables.",
+          "type": "milestone"
+        },
+        {
+          "id": "milestone_3",
+          "name": "Brand system delivery",
+          "date": "2026-06-13",
+          "date_source": "explicit",
+          "source_excerpt": "Brand system delivered on June 13, 2026.",
+          "description": "Logo, colour, typography, and core components.",
+          "type": "milestone"
+        },
+        {
+          "id": "milestone_4",
+          "name": "Final delivery",
+          "date": "2026-07-04",
+          "date_source": "explicit",
+          "source_excerpt": "Final delivery on July 4, 2026.",
+          "description": "All assets, source files, and brand guidelines delivered.",
+          "type": "delivery"
+        }
+      ],
+      "phases": [
+        {
+          "name": "Discovery",
+          "start_date": "2026-04-08",
+          "end_date": "2026-05-09",
+          "duration": "5 weeks",
+          "description": "Audit, stakeholder interviews, brand audit and competitive landscape.",
+          "source_excerpt": "Phase 1: Discovery (5 weeks)."
+        },
+        {
+          "name": "Brand system",
+          "start_date": "2026-05-10",
+          "end_date": "2026-06-13",
+          "duration": "5 weeks",
+          "description": "Logo, colour, typography, voice, and component library.",
+          "source_excerpt": "Phase 2: Brand system development (5 weeks)."
+        },
+        {
+          "name": "Production & handoff",
+          "start_date": "2026-06-14",
+          "end_date": "2026-07-04",
+          "duration": "3 weeks",
+          "description": "Production assets, source files, and brand guidelines documentation.",
+          "source_excerpt": "Phase 3: Production and handoff (3 weeks)."
+        }
+      ]
+    },
+
+    "obligations": {
+      "scope_of_work": {
+        "description": "Brand refresh engagement: discovery, identity system development, and production-ready handoff. Excludes ongoing creative direction, motion design, and packaging.",
+        "source_excerpt": "Brand refresh engagement scope per Schedule A."
+      },
+      "deliverables": [
+        {
+          "id": "deliverable_1",
+          "name": "Discovery report & strategy brief",
+          "description": "Audit findings, competitive landscape, brand strategy recommendations.",
+          "acceptance_criteria": "Written acceptance from Client within 5 business days of delivery; otherwise deemed accepted.",
+          "due_date": "2026-05-09",
+          "responsible_party": "Service Provider",
+          "sequence_order": 1,
+          "linked_payment": "payment_2",
+          "dependencies": [],
+          "source_excerpt": "Deliverable 1 — Discovery report."
+        },
+        {
+          "id": "deliverable_2",
+          "name": "Brand system",
+          "description": "Logo lockups, colour system, typography, voice & tone guide, core component library.",
+          "acceptance_criteria": "Deliverables presented in Figma; Client provides written acceptance within 5 business days.",
+          "due_date": "2026-06-13",
+          "responsible_party": "Service Provider",
+          "sequence_order": 2,
+          "linked_payment": "payment_3",
+          "dependencies": ["deliverable_1"],
+          "source_excerpt": "Deliverable 2 — Brand system."
+        },
+        {
+          "id": "deliverable_3",
+          "name": "Production assets & brand guidelines",
+          "description": "Final logo files, source files (Figma + Adobe), brand guidelines PDF, asset library handoff.",
+          "acceptance_criteria": "Final delivery via shared drive; deemed accepted on Day 7 if no written objection.",
+          "due_date": "2026-07-04",
+          "responsible_party": "Service Provider",
+          "sequence_order": 3,
+          "linked_payment": "payment_4",
+          "dependencies": ["deliverable_2"],
+          "source_excerpt": "Deliverable 3 — Production handoff."
+        }
+      ],
+      "obligations": [
+        {
+          "party": "Service Provider",
+          "obligation": "Deliver all milestones per Schedule A on agreed dates.",
+          "deadline": "2026-07-04",
+          "consequences": "Termination for cause on material breach uncured for 14 days.",
+          "source_excerpt": "Section 2: Service Provider obligations."
+        },
+        {
+          "party": "Service Provider",
+          "obligation": "Maintain professional workmanship and non-infringement.",
+          "deadline": null,
+          "consequences": "Indemnification of Client per §8.1.",
+          "source_excerpt": "Section 4: Warranties."
+        },
+        {
+          "party": "Client",
+          "obligation": "Provide brand assets, stakeholder access, and timely feedback (within 5 business days per deliverable).",
+          "deadline": null,
+          "consequences": "Deemed acceptance after 5 business days of silence; project timeline adjusts accordingly.",
+          "source_excerpt": "Section 3: Client responsibilities."
+        },
+        {
+          "party": "Client",
+          "obligation": "Pay invoices within 14 days of issuance.",
+          "deadline": null,
+          "consequences": "1.5% monthly interest on overdue balances.",
+          "source_excerpt": "Section 5: Payment terms."
+        },
+        {
+          "party": "Client",
+          "obligation": "Sign off on milestones in writing within 5 business days.",
+          "deadline": null,
+          "consequences": "Deemed acceptance on Day 6.",
+          "source_excerpt": "Section 4.3: Acceptance."
+        },
+        {
+          "party": "Client",
+          "obligation": "Maintain confidentiality of Service Provider proprietary materials.",
+          "deadline": null,
+          "consequences": "Mutual indemnification per §7.",
+          "source_excerpt": "Section 7: Confidentiality."
+        }
+      ]
+    }
+  },
+
+  "analysis": {
+    "risks": {
+      "perspective": "Service provider",
+      "risks": [
+        {
+          "category": "OPERATIONAL",
+          "severity": "MEDIUM",
+          "confidence": "HIGH",
+          "title": "Stakeholder feedback bottleneck",
+          "description": "5 business days for written acceptance is generous, but if multiple stakeholders are involved consensus may take longer than the deemed-acceptance window.",
+          "potential_impact": "Late feedback on Discovery slips Brand system kickoff."
+        },
+        {
+          "category": "FINANCIAL",
+          "severity": "LOW",
+          "confidence": "HIGH",
+          "title": "1.5% monthly interest may be unenforceable in practice",
+          "description": "While the contract specifies late-payment interest, enforcement on small balances is rarely worth the friction.",
+          "potential_impact": "Reminder cadence matters more than the headline penalty."
+        },
+        {
+          "category": "OPERATIONAL",
+          "severity": "MEDIUM",
+          "confidence": "MEDIUM",
+          "title": "Scope ambiguity around 'voice & tone guide'",
+          "description": "Voice & tone is included in the Brand system but isn't separately scoped — could become a revision sink.",
+          "potential_impact": "Treat as one round of revisions; flag as change order if stakeholder requests deepen."
+        }
+      ],
+      "risk_summary": {
+        "total_risks": 3,
+        "critical_risks": 0,
+        "high_risks": 0,
+        "medium_risks": 2,
+        "low_risks": 1,
+        "overall_risk_level": "MEDIUM"
+      }
+    },
+    "missing_protections": null,
+    "recommendations": {
+      "input_completeness": null,
+      "must_have_changes": [],
+      "important_changes": [
+        {
+          "issue": "Add explicit revision rounds per deliverable",
+          "current_language": "Acceptance criteria reference written feedback within 5 business days but do not cap revisions.",
+          "proposed_change": "Each deliverable includes up to 2 rounds of revisions; further rounds billed as change orders at $200/hour.",
+          "rationale": "Caps revision scope and protects against scope creep on stakeholder consensus.",
+          "priority": "HIGH"
+        }
+      ],
+      "negotiation_strategy": "This is a well-structured contract. Lock the next renewal with explicit revision caps.",
+      "overall_recommendation": "PROCEED",
+      "recommendation_confidence": "HIGH"
+    }
+  },
+
+  "intelligence": {
+    "executive_summary": "$80,000 thirteen-week brand-refresh engagement. Strong contract with milestone-based payments (25/30/25/20), Net 14 payment terms, and a 15% kill fee on termination. Currently in the Discovery phase, on track. Main operational risk: stakeholder consensus could slip the Discovery acceptance date.",
+    "contract_health": {
+      "overall_score": 82,
+      "legal_framework_score": 88,
+      "operational_clarity_score": 78,
+      "financial_protection_score": 85,
+      "summary": "Well-structured contract. Some operational tightening would help but no blockers."
+    },
+    "critical_flags": [
+      {
+        "flag": "ip_transfer_trigger_unspecified",
+        "severity": "HIGH",
+        "field": "extraction.clauses.clauses[ip_assignment]",
+        "description": "IP assignment clause says 'upon final payment' but doesn't specify what counts as final — the 20% retainer or the full $80,000.",
+        "action_required": "Clarify with Acme in writing before Final Delivery: IP transfers when the 20% retainer clears, not on signature. Otherwise you risk handing over source files before the last payment lands."
+      },
+      {
+        "flag": "feedback_window_ambiguity",
+        "severity": "HIGH",
+        "field": "extraction.obligations.obligations[client_feedback]",
+        "description": "Client feedback window is 5 business days but 'business day' isn't defined. With a US client and a UK provider, calendar misalignment can silently extend Discovery by a week.",
+        "action_required": "Send a kickoff confirmation email defining 'business day' as Monday–Friday excluding US federal holidays. Pin it to the contract by reference."
+      }
+    ],
+    "risk_mitigations": [
+      {
+        "risk_title": "Stakeholder feedback bottleneck",
+        "risk_severity": "MEDIUM",
+        "mitigation_strategy": "Set a 15-minute weekly checkpoint with the primary client contact and a 30-minute milestone review with the broader stakeholder group. This makes the 5-day window achievable and surfaces dissent early.",
+        "fallback_if_not_negotiated": "Treat any feedback that arrives after Day 5 as 'requested changes' and quote them as a change order."
+      },
+      {
+        "risk_title": "Scope ambiguity around 'voice & tone guide'",
+        "risk_severity": "MEDIUM",
+        "mitigation_strategy": "Send a one-pager during Discovery defining the scope of the voice & tone deliverable: number of pillars, sample copy applications, and format. Get written confirmation before committing development time.",
+        "fallback_if_not_negotiated": "Treat the first version as MVP and any further depth as a change order at $200/hour."
+      },
+      {
+        "risk_title": "1.5% monthly interest may be unenforceable in practice",
+        "risk_severity": "LOW",
+        "mitigation_strategy": "Don't rely on the penalty — rely on the cadence. Send invoices on Day 1 of milestone, reminder on Day 7, formal notice on Day 14.",
+        "fallback_if_not_negotiated": "Pause work on the next milestone if D+14 hits without payment, citing the contract's mutual obligations."
+      }
+    ],
+    "cash_flow_analysis": {
+      "total_contract_value": 80000,
+      "currency": "USD",
+      "payment_events": [
+        {
+          "event": "Contract signed — 25% deposit due",
+          "amount": 20000,
+          "timing": "2026-04-08",
+          "cumulative_paid": 20000,
+          "cumulative_work_value": 0,
+          "exposure": -20000,
+          "note": "Deposit received before any work begins."
+        },
+        {
+          "event": "Discovery in progress",
+          "amount": 0,
+          "timing": "2026-04-25",
+          "cumulative_paid": 20000,
+          "cumulative_work_value": 12000,
+          "exposure": -8000,
+          "note": "Mid-Discovery checkpoint. Client is paid ahead of work value."
+        },
+        {
+          "event": "Discovery acceptance + 30% milestone",
+          "amount": 24000,
+          "timing": "2026-05-09",
+          "cumulative_paid": 44000,
+          "cumulative_work_value": 26000,
+          "exposure": -18000,
+          "note": "Cumulative paid ahead of work value."
+        },
+        {
+          "event": "Brand system delivery + 25% milestone",
+          "amount": 20000,
+          "timing": "2026-06-13",
+          "cumulative_paid": 64000,
+          "cumulative_work_value": 64000,
+          "exposure": 0,
+          "note": "Pay-as-you-go: cash and work flat align."
+        },
+        {
+          "event": "Final delivery + 20% final",
+          "amount": 16000,
+          "timing": "2026-07-04",
+          "cumulative_paid": 80000,
+          "cumulative_work_value": 80000,
+          "exposure": 0,
+          "note": "Closed out, fully paid."
+        }
+      ],
+      "max_exposure": {
+        "amount": -8000,
+        "occurs_at": "2026-04-25",
+        "note": "Cash exceeds work value through most of the engagement — cash-positive throughout."
+      },
+      "cash_flow_risk_level": "LOW",
+      "recommendation": "Cash-positive structure. Use the headroom to invest in tooling for the next engagement."
+    },
+    "leverage_analysis": {
+      "description": "Leverage stays balanced thanks to the milestone payment structure.",
+      "leverage_points": [
+        {
+          "phase": "Pre-signing",
+          "leverage": "HIGH",
+          "reason": "Standard moment to negotiate. Already used to lock in 25% deposit + 15% kill fee.",
+          "action": "Negotiated. Renew posture next engagement: add explicit revision caps."
+        },
+        {
+          "phase": "Discovery",
+          "leverage": "MEDIUM-HIGH",
+          "reason": "Deposit collected. Client has invested time in stakeholder interviews.",
+          "action": "Use this to set documentation expectations early — voice & tone scope, change-order pricing."
+        },
+        {
+          "phase": "Brand system",
+          "leverage": "MEDIUM",
+          "reason": "Milestone payment received. Client has a tangible system in hand.",
+          "action": "Standard mid-engagement posture. Watch for scope creep."
+        },
+        {
+          "phase": "Production & handoff",
+          "leverage": "HIGH",
+          "reason": "Source files and IP transfer are gated on final payment. Strong leverage.",
+          "action": "Don't release source files until the final 20% clears."
+        }
+      ]
+    },
+    "phase_intelligence": [
+      {
+        "phase": "Discovery",
+        "week": "Weeks 1–5 (Apr 8 – May 9)",
+        "key_risks": [
+          "Stakeholder feedback bottleneck",
+          "Scope creep on voice & tone"
+        ],
+        "key_actions": [
+          "Set up weekly 15-min checkpoint with primary contact",
+          "Define voice & tone scope in writing during Week 2",
+          "Deliver discovery report by Day 32 with clear acceptance trigger"
+        ],
+        "payment_status": "$20,000 received (25% deposit). Cash-ahead.",
+        "leverage_position": "MEDIUM-HIGH — Client has skin in the game."
+      },
+      {
+        "phase": "Brand system",
+        "week": "Weeks 6–10 (May 10 – Jun 13)",
+        "key_risks": [
+          "Direction reset at first review",
+          "Component library scope expansion"
+        ],
+        "key_actions": [
+          "Confirm wireframe direction is approved before kickoff",
+          "Limit Brand system review to 2 rounds of revisions",
+          "Trigger second invoice on Discovery acceptance"
+        ],
+        "payment_status": "$24,000 due on Discovery acceptance. Cumulative $44,000 / $80,000.",
+        "leverage_position": "MEDIUM — Client invested. Switching cost rising."
+      },
+      {
+        "phase": "Production & handoff",
+        "week": "Weeks 11–13 (Jun 14 – Jul 4)",
+        "key_risks": [
+          "Last-minute brand adjustments",
+          "Source file release before payment"
+        ],
+        "key_actions": [
+          "Lock all design decisions before Day 70",
+          "Hold source files until final 20% clears",
+          "Schedule a 30-min handoff session with stakeholder team"
+        ],
+        "payment_status": "$36,000 still due across milestones 3 and 4.",
+        "leverage_position": "HIGH — IP gated on payment."
+      }
+    ],
+    "contingency_playbook": [
+      {
+        "scenario": "Discovery acceptance gets pushed past the 5-day window",
+        "likelihood": "HIGH",
+        "trigger": "No response from Acme within 5 business days of delivering the Discovery deliverable.",
+        "response_steps": [
+          "Send a one-line nudge with the original delivery email re-attached on Day 5.",
+          "If still silent on Day 7, formally invoke the 'feedback timeout' clause: any feedback after Day 5 becomes a change order.",
+          "Pause Brand-system kickoff until acceptance is logged in writing.",
+          "Cite the contract's 'business day' definition (set in your kickoff confirmation) to avoid a calendar dispute."
+        ],
+        "financial_impact": "Each week of slip pushes $24,000 (Brand-system milestone) out by a week. Maintaining the cadence preserves cash flow."
+      },
+      {
+        "scenario": "Stakeholders ask for a 'small' brand-direction reset at first review",
+        "likelihood": "MEDIUM",
+        "trigger": "Phrases like 'we love most of it but…' or new stakeholders introduced after Discovery acceptance.",
+        "response_steps": [
+          "Acknowledge in writing within 24 hours and ask for the specific reset in writing.",
+          "Quote the reset as a change order at $200/hr against the original Discovery sign-off.",
+          "If under $4,000, offer to absorb half as goodwill — preserve the relationship without setting precedent.",
+          "Document acceptance of the change order before resuming brand-system work."
+        ],
+        "financial_impact": "Direction reset at this stage typically costs 8-15 hours of rework. At $200/hr, that's $1,600–$3,000."
+      },
+      {
+        "scenario": "Final payment ($16,000) goes silent past Net 14",
+        "likelihood": "MEDIUM",
+        "trigger": "D+14 from Final Delivery invoice with no payment and no acknowledgment.",
+        "response_steps": [
+          "Withhold source files and master files — IP only transfers on final payment per the contract.",
+          "Send the formal D+14 notice citing the IP-transfer clause and the 1.5% monthly interest term.",
+          "Offer a payment plan if Acme cites cash-flow issues, but require it in writing with a fixed schedule.",
+          "On D+30, escalate to dispute resolution per the contract's mediation clause."
+        ],
+        "financial_impact": "$16,000 outstanding. IP retention is the strongest leverage — exercise it firmly but professionally."
+      }
+    ]
+  },
+
+  "workflow": {
+    "phases": [
+      {
+        "name": "Discovery",
+        "start_date": "2026-04-08",
+        "end_date": "2026-05-09",
+        "duration": "5 weeks",
+        "description": "Audit, stakeholder interviews, brand audit and competitive landscape.",
+        "tasks": [
+          { "name": "Kickoff with all stakeholders", "duration": "2 hours", "assignee": "Service Provider", "deliverable_id": "deliverable_1", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Stakeholder interviews (8 sessions)", "duration": "2 weeks", "assignee": "Service Provider", "deliverable_id": "deliverable_1", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Brand audit & competitive landscape", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_1", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Synthesise discovery report", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_1", "dependencies": [], "basis": "inferred", "basis_source": "Standard practice" },
+          { "name": "Client review of discovery report", "duration": "5 days", "assignee": "Client", "deliverable_id": "deliverable_1", "dependencies": [], "basis": "extracted", "basis_source": "§4.3" }
+        ]
+      },
+      {
+        "name": "Brand system",
+        "start_date": "2026-05-10",
+        "end_date": "2026-06-13",
+        "duration": "5 weeks",
+        "description": "Logo, colour, typography, voice, and component library.",
+        "tasks": [
+          { "name": "Logo exploration (3 directions)", "duration": "1.5 weeks", "assignee": "Service Provider", "deliverable_id": "deliverable_2", "dependencies": [], "basis": "inferred", "basis_source": "Standard process" },
+          { "name": "Colour & typography system", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_2", "dependencies": [], "basis": "inferred", "basis_source": "Standard process" },
+          { "name": "Voice & tone guide", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_2", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Component library", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_2", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Client review of brand system", "duration": "5 days", "assignee": "Client", "deliverable_id": "deliverable_2", "dependencies": [], "basis": "extracted", "basis_source": "§4.3" }
+        ]
+      },
+      {
+        "name": "Production & handoff",
+        "start_date": "2026-06-14",
+        "end_date": "2026-07-04",
+        "duration": "3 weeks",
+        "description": "Production assets, source files, brand guidelines.",
+        "tasks": [
+          { "name": "Apply brand to template assets", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_3", "dependencies": [], "basis": "inferred", "basis_source": "Standard process" },
+          { "name": "Brand guidelines PDF", "duration": "1 week", "assignee": "Service Provider", "deliverable_id": "deliverable_3", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Final delivery & handoff session", "duration": "0.5 day", "assignee": "Service Provider", "deliverable_id": "deliverable_3", "dependencies": [], "basis": "extracted", "basis_source": "Schedule A" },
+          { "name": "Submit final invoice", "duration": "0.5 day", "assignee": "Service Provider", "deliverable_id": "deliverable_3", "dependencies": [], "basis": "extracted", "basis_source": "§5" }
+        ]
+      }
+    ],
+    "automation_opportunities": {
+      "recurring_tasks": [],
+      "notification_points": [
+        { "event": "Send discovery report — request acceptance within 5 business days", "date": "2026-05-04", "notify": ["client"], "basis": "extracted" },
+        { "event": "Trigger second invoice on discovery acceptance", "date": "2026-05-09", "notify": ["service_provider"], "basis": "extracted" },
+        { "event": "Send brand system for review", "date": "2026-06-08", "notify": ["client"], "basis": "extracted" },
+        { "event": "Trigger third invoice on brand system delivery", "date": "2026-06-13", "notify": ["service_provider"], "basis": "extracted" },
+        { "event": "Final handoff session — calendar block", "date": "2026-07-03", "notify": ["client", "service_provider"], "basis": "extracted" }
+      ]
+    },
+    "critical_path": ["deliverable_1", "deliverable_2", "deliverable_3"],
+    "critical_path_basis": "extracted",
+    "resource_requirements": [
+      "Stakeholder roster + decision-maker map (5 people max)",
+      "Brand assets: existing logos, type system, photography library",
+      "Access to Figma org for shared component delivery",
+      "Calendar holds for two milestone reviews (May 9 + June 13)",
+      "Final-asset destination drive (Google Drive or Dropbox)"
+    ]
+  },
+
+  "scores": {
+    "overall_score": 82,
+    "risk_score": 70,
+    "protection_score": 88,
+    "financial_clarity_score": 92,
+    "timeline_clarity_score": 88,
+    "obligation_clarity_score": 78,
+    "scoring_notes": "Strong contract overall. Milestone payments and explicit Net 14 terms shore up financial clarity. Acceptance criteria and revision caps could be tighter."
+  },
+
+  "confidence": {
+    "level": "HIGH",
+    "score": 92,
+    "disclaimers": [],
+    "breakdown": {
+      "grounding": 95,
+      "cross_reference": 96,
+      "agent_quality": 90,
+      "extraction_completeness": 100
+    }
+  },
+
+  "processing": {
+    "total_duration_ms": 12400,
+    "stage_durations": {
+      "text_extraction_ms": 720,
+      "detection_ms": 980,
+      "parallel_extraction_ms": 3800,
+      "merge_and_grounding_ms": 480,
+      "tier_3a_risk_analysis_ms": 3100,
+      "tier_3b_recommendation_ms": 2400,
+      "workflow_generation_ms": 720,
+      "scoring_and_assembly_ms": 200
+    },
+    "cost": {
+      "total_usd": 0.072,
+      "by_tier": {}
+    }
+  }
+}

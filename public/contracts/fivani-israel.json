@@ -1,0 +1,1427 @@
+{
+  "success": true,
+  "engine_version": "5.0.0",
+  "schema_version": "3.1.0",
+  "analyzed_at": "2026-04-20T10:15:42.000Z",
+  "contract_id": "cont_7d3e9f1a2b8c",
+
+  "detection": {
+    "is_contract": true,
+    "confidence": 98,
+    "document_type": "master_service_agreement",
+    "rejection_reason": null,
+    "contract_elements_found": {
+      "has_parties": true,
+      "has_obligations": true,
+      "has_payment_terms": true,
+      "has_signature_blocks": true,
+      "has_legal_language": true
+    }
+  },
+
+  "extraction": {
+    "parties": [
+      {
+        "name": "Fivani LTD",
+        "role": "Client",
+        "email": null,
+        "phone": null,
+        "address": "London, United Kingdom",
+        "signatory": true,
+        "signature_date": null,
+        "authorized_signatory": "Norman ODEH",
+        "entity_type": "company",
+        "source_excerpt": "Fivani LTD A company registered in London, United Kingdom (hereinafter referred to as \"Client\")"
+      },
+      {
+        "name": "Israel Ajala",
+        "role": "Service Provider",
+        "email": "ajalaisrael2015@gmail.com",
+        "phone": "+234 810 1533 174",
+        "address": "Ibadan, Nigeria",
+        "signatory": true,
+        "signature_date": null,
+        "authorized_signatory": "Israel Ajala",
+        "entity_type": "individual",
+        "source_excerpt": "Israel Ajala A Product Designer based in Ibadan, Nigeria (hereinafter referred to as \"Service Provider\")"
+      }
+    ],
+
+    "financial": {
+      "total_value": 300000,
+      "total_value_source": "For the initial project (Invoice Number 040307), the total fee is NGN 300,000 (Three Hundred Thousand Nigerian Naira).",
+      "currency": "NGN",
+      "currency_inferred": false,
+      "currency_source": "NGN 300,000 (Three Hundred Thousand Nigerian Naira)",
+      "payment_structure": "invoice",
+      "payment_schedule": [
+        {
+          "id": "payment_1",
+          "amount": "₦300,000",
+          "amount_numeric": 300000,
+          "percentage": "100%",
+          "due_date": null,
+          "trigger": "Receipt of invoice",
+          "type": "upon_invoice",
+          "linked_deliverables": ["deliverable_1"],
+          "source_excerpt": "Unless otherwise agreed, payment for services shall be made within [Number] days of receipt of the Service Provider's invoice.",
+          "flags": ["INCOMPLETE_TERM"]
+        }
+      ],
+      "payment_terms": null,
+      "payment_terms_note": "Payment term has an unfilled placeholder: '[Number] days of receipt of the Service Provider's invoice.' The actual payment window is undefined.",
+      "payment_method": "bank_transfer",
+      "payment_details": {
+        "account_name": "Ajala Israel Akinloluwa",
+        "account_number": "2086749358",
+        "bank_name": "United Bank of Africa - UBA"
+      },
+      "late_penalties": null,
+      "late_penalties_source": null,
+      "expenses": null,
+      "invoice_reference": "040307",
+      "fee_structure_note": "Fees are per-SOW. The ₦300,000 covers the initial project only. Future SOWs will have separate fee agreements."
+    },
+
+    "clauses": {
+      "clauses": [
+        {
+          "type": "termination",
+          "title": "Termination for Convenience",
+          "content": "Either party may terminate with 30 days written notice. No mention of compensation for work-in-progress upon termination for convenience.",
+          "source_excerpt": "Either Party may terminate this Agreement for convenience by providing thirty (30) days' written notice to the other Party.",
+          "implications": "30-day notice period is generous compared to industry standard (7-14 days). However, the clause does not address payment for partially completed work upon termination."
+        },
+        {
+          "type": "termination",
+          "title": "Termination for Cause",
+          "content": "Immediate termination if the other party breaches a material term and fails to cure within 15 days, or becomes insolvent/files for bankruptcy.",
+          "source_excerpt": "Either Party may terminate this Agreement immediately upon written notice if the other Party: (a) breaches any material term or condition of this Agreement and fails to cure such breach within fifteen (15) days after receiving written notice thereof; (b) becomes insolvent or files for bankruptcy.",
+          "implications": "The 15-day cure period is fair and standard. Provides both parties with an opportunity to fix issues before termination."
+        },
+        {
+          "type": "ip_ownership",
+          "title": "Intellectual Property",
+          "content": "All IP rights transfer to Client upon full payment under the applicable SOW. Service Provider retains portfolio and promotional usage rights, provided no confidential information is disclosed.",
+          "source_excerpt": "Upon full payment of all fees due under an SOW, all intellectual property rights, including copyrights, in the deliverables created by the Service Provider for the Client under that SOW shall be exclusively owned by the Client. The Service Provider retains the right to use the deliverables for portfolio and promotional purposes, provided such use does not disclose any confidential information of the Client.",
+          "implications": "IP is conditioned on full payment — this is a strong protection for the Service Provider. The portfolio carve-out is standard and important for a freelance designer's business."
+        },
+        {
+          "type": "confidentiality",
+          "title": "Confidentiality",
+          "content": "Mutual confidentiality obligation covering all non-public information, including business plans, technical data, and customer information. Survives termination.",
+          "source_excerpt": "Both Parties agree to keep confidential all non-public information disclosed by the other Party during the term of this Agreement, including but not limited to business plans, technical data, and customer information. This obligation shall survive the termination of this Agreement.",
+          "implications": "No expiry date on the confidentiality obligation — it survives 'indefinitely' after termination. Consider whether a time-limited tail (e.g., 2-3 years) would be more practical."
+        },
+        {
+          "type": "indemnification",
+          "title": "Mutual Indemnification",
+          "content": "Each party indemnifies the other against claims, losses, damages, and costs arising from breach of the agreement.",
+          "source_excerpt": "Each Party shall indemnify, defend, and hold harmless the other Party from and against any and all claims, losses, damages, liabilities, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to any breach of this Agreement by the indemnifying Party.",
+          "implications": "Mutual and balanced. Importantly includes attorneys' fees. This is standard and fair."
+        },
+        {
+          "type": "liability",
+          "title": "Limitation of Liability",
+          "content": "Neither party is liable for indirect, incidental, special, consequential, or punitive damages. Total aggregate liability capped at total fees paid or payable under the applicable SOW.",
+          "source_excerpt": "THE TOTAL AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT SHALL NOT EXCEED THE TOTAL FEES PAID OR PAYABLE BY THE CLIENT TO THE SERVICE PROVIDER UNDER THE APPLICABLE SOW.",
+          "implications": "Strong protection for both parties. The cap is per-SOW, not per-Agreement — so for the initial project, maximum liability is ₦300,000. Future SOWs would have their own caps based on their fees."
+        },
+        {
+          "type": "dispute_resolution",
+          "title": "Governing Law and Dispute Resolution",
+          "content": "Governed by laws of England and Wales. Disputes resolved by LCIA arbitration in London.",
+          "source_excerpt": "This Agreement shall be governed by and construed in accordance with the laws of England and Wales. Any dispute, controversy, or claim arising out of or relating to this Agreement, or the breach, termination, or invalidity thereof, shall be settled by arbitration in London, United Kingdom, in accordance with the rules of the London Court of International Arbitration (LCIA).",
+          "implications": "LCIA arbitration is expensive — filing fees start at £1,750 and hourly arbitrator rates can exceed £500/hour. For a ₦300,000 (approximately £150) contract, the dispute resolution cost would far exceed the contract value. This effectively makes disputes uneconomical to pursue for either party on a per-SOW basis."
+        },
+        {
+          "type": "warranties",
+          "title": "Service Provider Warranties",
+          "content": "Service Provider warrants: necessary skills and experience, professional workmanship, deliverables won't infringe third-party IP.",
+          "source_excerpt": "The Service Provider represents and warrants that: (a) it has the necessary skills, experience, and resources to perform the services; (b) the services will be performed in a professional and workmanlike manner; (c) the deliverables will not infringe upon the intellectual property rights of any third party.",
+          "implications": "Standard professional services warranties. The non-infringement warranty means the Service Provider must ensure all design assets (fonts, icons, images) are properly licensed."
+        },
+        {
+          "type": "amendments",
+          "title": "Amendments",
+          "content": "No amendment effective unless in writing and signed by both parties.",
+          "source_excerpt": "No amendment or modification of this Agreement shall be effective unless in writing and signed by authorized representatives of both Parties.",
+          "implications": "Protects against verbal scope changes. Any new SOW or change to terms must be documented."
+        },
+        {
+          "type": "notices",
+          "title": "Notices",
+          "content": "Written notices required — personal delivery, certified mail, or email with confirmation of receipt.",
+          "source_excerpt": "All notices and other communications hereunder shall be in writing and shall be deemed to have been duly given when delivered personally, sent by certified or registered mail, return receipt requested, or by email with confirmation of receipt.",
+          "implications": "Email is valid for notices if confirmation of receipt is obtained. Always request read receipts or ask for explicit confirmation when sending important notices."
+        }
+      ],
+      "governing_law": "England and Wales",
+      "governing_law_source": "This Agreement shall be governed by and construed in accordance with the laws of England and Wales.",
+      "jurisdiction": "London, United Kingdom",
+      "dispute_resolution_method": "arbitration"
+    },
+
+    "timeline": {
+      "effective_date": "2026-04-03",
+      "effective_date_source": "This Master Service Agreement (\"Agreement\") is entered into as of April 3, 2026 (\"Effective Date\")",
+      "start_date": "2026-04-03",
+      "start_date_source": "This Agreement shall commence on the Effective Date",
+      "end_date": "2026-04-17",
+      "end_date_source": null,
+      "duration": "2 weeks",
+      "duration_source": "The initial project duration for the redesign of the \"Contract Details and analysis page\" is two (2) weeks from the Effective Date.",
+      "duration_note": "This is the initial project duration. The MSA itself continues until terminated — only the first SOW has a 2-week timeline.",
+      "renewal_terms": null,
+      "milestones": [
+        {
+          "id": "milestone_1",
+          "name": "Initial Project Start",
+          "date": "2026-04-03",
+          "date_source": "explicit",
+          "source_excerpt": "This Agreement shall commence on the Effective Date",
+          "description": "Project begins — redesign of Contract Details and analysis page",
+          "type": "start"
+        },
+        {
+          "id": "milestone_2",
+          "name": "Initial Project Completion",
+          "date": "2026-04-17",
+          "date_source": "inferred",
+          "source_excerpt": "The initial project duration for the redesign of the \"Contract Details and analysis page\" is two (2) weeks from the Effective Date.",
+          "description": "All deliverables for the Contract Details and analysis page redesign due",
+          "type": "delivery"
+        }
+      ],
+      "phases": [
+        {
+          "name": "Initial SOW — Contract Details and Analysis Page Redesign",
+          "start_date": "2026-04-03",
+          "end_date": "2026-04-17",
+          "duration": "2 weeks",
+          "description": "UI redesign of the Contract Details and analysis page for Fivani's SaaS application",
+          "source_excerpt": "The initial project, as referenced in Invoice Number 040307, involves the redesign of the \"Contract Details and analysis page.\""
+        }
+      ],
+      "key_dates": [
+        {
+          "name": "Effective Date / Project Start",
+          "date": "2026-04-03",
+          "purpose": "Agreement commencement and initial project start",
+          "source_excerpt": "This Master Service Agreement (\"Agreement\") is entered into as of April 3, 2026 (\"Effective Date\")"
+        },
+        {
+          "name": "Initial Project Deadline",
+          "date": "2026-04-17",
+          "purpose": "Two-week deadline for initial SOW deliverables",
+          "source_excerpt": "The initial project duration for the redesign of the \"Contract Details and analysis page\" is two (2) weeks from the Effective Date."
+        }
+      ]
+    },
+
+    "obligations": {
+      "scope_of_work": {
+        "description": "UI design services for Fivani's SaaS application, with the initial project focused on redesigning the Contract Details and analysis page. Future work to be defined in separate SOWs.",
+        "inclusions": [
+          "UI design services for Fivani's SaaS application",
+          "Redesign of the Contract Details and analysis page (initial SOW)",
+          "Wireframes, mockups, prototypes, design specifications, and final UI assets (as defined per SOW)"
+        ],
+        "exclusions": [],
+        "exclusions_note": "No explicit exclusions listed. The contract says deliverables 'may include, but are not limited to' certain items — this open-ended language means the exact scope of each project depends entirely on the SOW.",
+        "change_order_process": null,
+        "change_order_note": "No formal change order process. The amendment clause (Section 11.2) requires written agreement for modifications, which provides implicit protection but no specific process for handling mid-project scope changes.",
+        "source_excerpt": "The Service Provider shall provide UI design services for the Client's SaaS application, specifically focusing on the user interface redesign to be visually appealing. The detailed scope of work for each project undertaken under this Agreement shall be defined in separate Statements of Work (\"SOWs\"), which shall be incorporated by reference into this Agreement."
+      },
+      "deliverables": [
+        {
+          "id": "deliverable_1",
+          "name": "Contract Details and Analysis Page — UI Redesign",
+          "description": "Complete UI redesign of the Contract Details and analysis page for Fivani's SaaS platform. Specific deliverable assets to be defined in the SOW, potentially including wireframes, mockups, prototypes, design specifications, and final UI assets.",
+          "due_date": "2026-04-17",
+          "acceptance_criteria": null,
+          "dependencies": [],
+          "responsible_party": "Service Provider",
+          "sequence_order": 1,
+          "linked_payment": "payment_1",
+          "source_excerpt": "The initial project, as referenced in Invoice Number 040307, involves the redesign of the \"Contract Details and analysis page.\""
+        }
+      ],
+      "obligations": [
+        {
+          "party": "Service Provider",
+          "obligation": "Perform UI design services with necessary skills, in a professional and workmanlike manner",
+          "deadline": "2026-04-17",
+          "consequences": "Material breach → 15-day cure period → termination for cause",
+          "source_excerpt": "The Service Provider represents and warrants that: (a) it has the necessary skills, experience, and resources to perform the services; (b) the services will be performed in a professional and workmanlike manner"
+        },
+        {
+          "party": "Service Provider",
+          "obligation": "Ensure deliverables do not infringe third-party intellectual property",
+          "deadline": null,
+          "consequences": "Indemnification liability for IP infringement claims",
+          "source_excerpt": "the deliverables will not infringe upon the intellectual property rights of any third party"
+        },
+        {
+          "party": "Service Provider",
+          "obligation": "Maintain confidentiality of Client's non-public information",
+          "deadline": null,
+          "consequences": "Survives termination indefinitely. Breach could trigger indemnification.",
+          "source_excerpt": "Both Parties agree to keep confidential all non-public information disclosed by the other Party during the term of this Agreement"
+        },
+        {
+          "party": "Client",
+          "obligation": "Provide timely access to necessary information and resources",
+          "deadline": null,
+          "consequences": "No explicit consequence for Client delay. Project timeline may extend.",
+          "source_excerpt": "it will provide timely access to necessary information and resources required by the Service Provider to perform the services"
+        },
+        {
+          "party": "Client",
+          "obligation": "Pay fees as specified in each SOW upon receipt of invoice",
+          "deadline": null,
+          "consequences": "IP rights do not transfer until full payment. Material breach after cure period.",
+          "source_excerpt": "the Client shall pay the Service Provider fees as specified in each SOW"
+        },
+        {
+          "party": "Client",
+          "obligation": "Maintain confidentiality of Service Provider's non-public information",
+          "deadline": null,
+          "consequences": "Survives termination indefinitely. Breach could trigger indemnification.",
+          "source_excerpt": "Both Parties agree to keep confidential all non-public information disclosed by the other Party during the term of this Agreement"
+        }
+      ]
+    },
+
+    "_grounding_metadata": {
+      "score": 92,
+      "verified": 28,
+      "unverified": 2,
+      "missing": 1
+    },
+
+    "_semantic_grounding": {
+      "total_checks": 14,
+      "passed": 13,
+      "failed": 1,
+      "failed_claims": [
+        {
+          "path": "timeline.end_date",
+          "reason": "End date 2026-04-17 inferred from '2 weeks from Effective Date' — not stated explicitly as a calendar date",
+          "severity": "LOW"
+        }
+      ]
+    },
+
+    "_merge_metadata": {
+      "merged_at": "2026-04-20T10:15:34.000Z",
+      "agents_succeeded": ["parties", "financial", "clauses", "timeline", "obligations"],
+      "agents_failed": [],
+      "chunk_merge": null
+    },
+
+    "_cross_reference": {
+      "extraction_conflicts": [],
+      "analysis_conflicts": [],
+      "total_conflicts": 0,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+
+  "analysis": {
+    "risks": {
+      "perspective": "service_provider",
+      "risks": [
+        {
+          "category": "FINANCIAL",
+          "severity": "CRITICAL",
+          "confidence": "HIGH",
+          "title": "Payment term is undefined — unfilled placeholder",
+          "description": "Section 4.2 states payment shall be made within '[Number] days' of invoice receipt. The placeholder was never filled in. There is literally no contractual payment deadline.",
+          "grounded_in": {
+            "extraction_path": "financial.payment_schedule[0]",
+            "extracted_value": "Within [Number] days of receipt of invoice",
+            "source_excerpt": "Unless otherwise agreed, payment for services shall be made within [Number] days of receipt of the Service Provider's invoice."
+          },
+          "potential_impact": "The Client has no contractual obligation to pay within any specific timeframe. If a dispute arises, the Service Provider cannot claim the payment is 'late' because no payment deadline exists."
+        },
+        {
+          "category": "FINANCIAL",
+          "severity": "HIGH",
+          "confidence": "HIGH",
+          "title": "No late payment penalties",
+          "description": "No provision for interest or penalties on overdue payments. Combined with the undefined payment term, the Service Provider has no financial leverage to ensure timely payment.",
+          "grounded_in": {
+            "extraction_path": "financial.late_penalties",
+            "extracted_value": null,
+            "source_excerpt": null
+          },
+          "potential_impact": "Even when the payment term placeholder is filled, there is no consequence for missing it. The Client can delay payment with no cost."
+        },
+        {
+          "category": "FINANCIAL",
+          "severity": "HIGH",
+          "confidence": "HIGH",
+          "title": "No compensation for work-in-progress upon termination for convenience",
+          "description": "Section 3.1 allows either party to terminate with 30 days notice, but does not address payment for partially completed work. The payment clause only covers 'services rendered' per the SOW with no pro-rata provision.",
+          "grounded_in": {
+            "extraction_path": "clauses.clauses[0]",
+            "extracted_value": "Either party may terminate with 30 days written notice",
+            "source_excerpt": "Either Party may terminate this Agreement for convenience by providing thirty (30) days' written notice to the other Party."
+          },
+          "potential_impact": "If the Client terminates after 1.5 weeks of a 2-week SOW, the Service Provider has completed 75% of the work but may not be entitled to any payment if the deliverables are incomplete."
+        },
+        {
+          "category": "OPERATIONAL",
+          "severity": "HIGH",
+          "confidence": "HIGH",
+          "title": "No acceptance criteria or review process for deliverables",
+          "description": "The contract defines no mechanism for deliverable acceptance, no review period, no revision limits, and no deemed acceptance if the Client does not respond.",
+          "grounded_in": {
+            "extraction_path": "obligations.deliverables[0].acceptance_criteria",
+            "extracted_value": null,
+            "source_excerpt": null
+          },
+          "potential_impact": "The Client can reject deliverables indefinitely without specific reasons. The Service Provider cannot trigger the payment clause because 'services rendered' is subjective without acceptance criteria."
+        },
+        {
+          "category": "LEGAL",
+          "severity": "HIGH",
+          "confidence": "HIGH",
+          "title": "Dispute resolution is disproportionately expensive relative to contract value",
+          "description": "LCIA arbitration in London for a ₦300,000 (approximately £150) contract is economically irrational. Filing fees alone exceed the contract value. This effectively means neither party can afford to pursue a dispute.",
+          "grounded_in": {
+            "extraction_path": "clauses.clauses[6]",
+            "extracted_value": "LCIA arbitration in London",
+            "source_excerpt": "Any dispute, controversy, or claim arising out of or relating to this Agreement, or the breach, termination, or invalidity thereof, shall be settled by arbitration in London, United Kingdom, in accordance with the rules of the London Court of International Arbitration (LCIA)."
+          },
+          "potential_impact": "The Service Provider (based in Nigeria) would need to engage London-based legal representation and travel to London for arbitration. The cost of pursuing a ₦300,000 claim through LCIA would likely exceed ₦5,000,000. This clause effectively protects the party with more resources."
+        },
+        {
+          "category": "OPERATIONAL",
+          "severity": "MEDIUM",
+          "confidence": "MEDIUM",
+          "title": "Deliverable scope for initial project is vaguely defined",
+          "description": "The initial SOW is described only as 'redesign of the Contract Details and analysis page' with a general list of potential deliverable types. No specific list of screens, components, or design assets is committed.",
+          "grounded_in": {
+            "extraction_path": "obligations.deliverables[0]",
+            "extracted_value": "Contract Details and Analysis Page — UI Redesign",
+            "source_excerpt": "The initial project, as referenced in Invoice Number 040307, involves the redesign of the \"Contract Details and analysis page.\""
+          },
+          "potential_impact": "Without a specific deliverables list, the Client and Service Provider may have different expectations. The Client could argue the redesign includes interactions, animations, and responsive variants while the Service Provider expected only static mockups."
+        },
+        {
+          "category": "OPERATIONAL",
+          "severity": "MEDIUM",
+          "confidence": "HIGH",
+          "title": "No scope change process for SOWs",
+          "description": "While the amendment clause requires written agreement for changes, there is no defined process for mid-SOW scope changes, no change order template, and no pricing mechanism for additional work.",
+          "grounded_in": {
+            "extraction_path": "obligations.scope_of_work.change_order_process",
+            "extracted_value": null,
+            "source_excerpt": null
+          },
+          "potential_impact": "Client may request additional pages, states, or components beyond the initial redesign scope. Without a formal change process, these requests become informal and hard to push back on."
+        },
+        {
+          "category": "FINANCIAL",
+          "severity": "MEDIUM",
+          "confidence": "MEDIUM",
+          "title": "100% post-delivery payment structure",
+          "description": "The entire ₦300,000 is payable upon invoice after service completion. There is no upfront payment or milestone-based structure for the initial SOW.",
+          "grounded_in": {
+            "extraction_path": "financial.payment_schedule[0]",
+            "extracted_value": "₦300,000 upon receipt of invoice",
+            "source_excerpt": "For the initial project (Invoice Number 040307), the total fee is NGN 300,000 (Three Hundred Thousand Nigerian Naira)."
+          },
+          "potential_impact": "The Service Provider bears 100% of the financial risk during the engagement. All work is completed before any payment is due. Combined with undefined payment terms, the Service Provider could complete all work and wait indefinitely for payment."
+        },
+        {
+          "category": "LEGAL",
+          "severity": "LOW",
+          "confidence": "MEDIUM",
+          "title": "Confidentiality obligation has no expiry",
+          "description": "The confidentiality clause survives termination indefinitely. Most standard confidentiality clauses have a 2-5 year post-termination tail.",
+          "grounded_in": {
+            "extraction_path": "clauses.clauses[3]",
+            "extracted_value": "Survives termination indefinitely",
+            "source_excerpt": "This obligation shall survive the termination of this Agreement."
+          },
+          "potential_impact": "Low practical risk, but technically the Service Provider is bound to confidentiality forever — even 20 years from now. In practice, this is rarely enforced but creates theoretical liability."
+        }
+      ],
+      "risk_summary": {
+        "total_risks": 9,
+        "critical_risks": 1,
+        "high_risks": 4,
+        "medium_risks": 3,
+        "low_risks": 1,
+        "overall_risk_level": "HIGH"
+      }
+    },
+
+    "missing_protections": {
+      "missing_protections": [
+        {
+          "protection": "Late Payment Penalties",
+          "playbook_id": "late_payment",
+          "category": "financial",
+          "severity": "HIGH",
+          "why_it_matters": "Without penalties for late payment, the Client has no financial incentive to pay on time. You've completed the work and handed over assets — your leverage is gone.",
+          "suggested_clause": "Invoices not paid within the agreed payment term shall accrue interest at a rate of 1.5% per month on the outstanding balance. Service Provider reserves the right to suspend work on subsequent SOWs if any invoice remains unpaid for more than 14 days past due.",
+          "industry_standard": "Standard freelance contracts include 1-2% monthly interest. UK Late Payment of Commercial Debts Act allows 8% above Bank of England base rate.",
+          "absence_confidence": "HIGH",
+          "search_evidence": {
+            "searched_terms": ["late payment", "interest", "overdue", "past due", "penalty", "late fee"],
+            "closest_match": null,
+            "closest_match_source": null,
+            "closest_match_gap": null
+          }
+        },
+        {
+          "protection": "Kill Fee / Termination Compensation",
+          "playbook_id": "kill_fee",
+          "category": "financial",
+          "severity": "HIGH",
+          "why_it_matters": "The 30-day termination-for-convenience clause doesn't address payment for work already completed. If you're 80% done when termination notice arrives, you may receive nothing for work delivered.",
+          "suggested_clause": "Upon termination for convenience by the Client, the Client shall pay the Service Provider for all work completed to the date of termination, calculated on a pro-rata basis relative to the total SOW fee, within 14 days of the termination date.",
+          "industry_standard": "AIGA standard contracts include pro-rata payment for completed work plus a kill fee of 25% of the remaining SOW value.",
+          "absence_confidence": "HIGH",
+          "search_evidence": {
+            "searched_terms": ["kill fee", "cancellation", "termination compensation", "work completed", "pro-rata", "termination payment"],
+            "closest_match": "Either Party may terminate this Agreement for convenience by providing thirty (30) days' written notice",
+            "closest_match_source": "Either Party may terminate this Agreement for convenience by providing thirty (30) days' written notice to the other Party.",
+            "closest_match_gap": "Termination clause defines the notice period but contains no provision for compensating work completed prior to termination."
+          }
+        },
+        {
+          "protection": "Scope Change Process / Change Order Fees",
+          "playbook_id": "scope_change",
+          "category": "scope",
+          "severity": "MEDIUM",
+          "why_it_matters": "The SOW structure provides some implicit protection (new work = new SOW), but mid-SOW scope creep — 'can you also redesign this other section while you're at it' — has no formal process.",
+          "suggested_clause": "Any work not defined in the current SOW is considered out of scope. Requests for additional work shall be documented in a written change order specifying the additional scope, timeline impact, and fees. No out-of-scope work shall commence without a signed change order.",
+          "industry_standard": "Standard practice in design contracts. The SOW structure should include a change order process within each SOW.",
+          "absence_confidence": "MEDIUM",
+          "search_evidence": {
+            "searched_terms": ["scope change", "change order", "additional work", "out of scope", "modification", "amendment"],
+            "closest_match": "No amendment or modification of this Agreement shall be effective unless in writing and signed by authorized representatives of both Parties.",
+            "closest_match_source": "No amendment or modification of this Agreement shall be effective unless in writing and signed by authorized representatives of both Parties.",
+            "closest_match_gap": "The amendment clause requires written agreement for formal modifications to the Agreement, but doesn't provide a lightweight process for handling minor scope additions within an active SOW."
+          }
+        },
+        {
+          "protection": "Force Majeure",
+          "playbook_id": "force_majeure",
+          "category": "liability",
+          "severity": "MEDIUM",
+          "why_it_matters": "If something beyond your control prevents delivery (power outage in Ibadan, internet infrastructure failure, illness), you could be in breach of the 'professional and workmanlike manner' warranty.",
+          "suggested_clause": "Neither Party shall be liable for delays or failure to perform caused by circumstances beyond their reasonable control, including natural disasters, infrastructure failures, or government actions. The affected Party shall notify the other Party promptly and make reasonable efforts to mitigate the impact.",
+          "industry_standard": "Standard in cross-border contracts. Particularly relevant given the Nigeria-UK geography and infrastructure differences.",
+          "absence_confidence": "HIGH",
+          "search_evidence": {
+            "searched_terms": ["force majeure", "act of god", "beyond reasonable control", "unforeseeable", "delay", "failure to perform"],
+            "closest_match": null,
+            "closest_match_source": null,
+            "closest_match_gap": null
+          }
+        }
+      ],
+      "partially_satisfied": [
+        {
+          "playbook_id": "acceptance_criteria",
+          "protection": "Acceptance Criteria & Deemed Acceptance",
+          "satisfied_by": "clauses.clauses[7]",
+          "source_excerpt": "The Service Provider represents and warrants that: (a) it has the necessary skills, experience, and resources to perform the services; (b) the services will be performed in a professional and workmanlike manner",
+          "coverage_description": "The contract establishes a quality standard ('professional and workmanlike manner') which provides a baseline for what constitutes acceptable work.",
+          "gap_description": "No specific review period, no revision limits, no deemed-acceptance clause, and no definition of what 'completion' means for triggering payment. The quality warranty is a broad standard, not a deliverable-specific acceptance mechanism.",
+          "recommended_addition": "Client shall review each deliverable within 5 business days of delivery and provide specific written feedback. Deliverables not rejected with specific reasons within this period shall be deemed accepted. Each deliverable includes up to 2 rounds of revisions. Additional revisions will be billed at the Service Provider's hourly rate."
+        },
+        {
+          "playbook_id": "revision_limits",
+          "protection": "Revision Round Limits",
+          "satisfied_by": "obligations.scope_of_work",
+          "source_excerpt": "The detailed scope of work for each project undertaken under this Agreement shall be defined in separate Statements of Work (\"SOWs\")",
+          "coverage_description": "The SOW structure implies that revision limits could be defined per-SOW, but the MSA itself doesn't set a default.",
+          "gap_description": "No default revision limit in the MSA. If an SOW doesn't explicitly specify revision rounds, there is no limit. The Service Provider could be asked for unlimited revisions.",
+          "recommended_addition": "Unless otherwise specified in the applicable SOW, each deliverable shall include up to 2 rounds of revisions. A revision round is defined as one consolidated set of feedback. Additional rounds shall be billed at [rate] per round."
+        }
+      ],
+      "protections_found": [
+        {
+          "playbook_id": "liability_cap",
+          "protection": "Limitation of Liability",
+          "satisfied_by": "clauses.clauses[5]",
+          "source_excerpt": "THE TOTAL AGGREGATE LIABILITY OF EITHER PARTY UNDER THIS AGREEMENT SHALL NOT EXCEED THE TOTAL FEES PAID OR PAYABLE BY THE CLIENT TO THE SERVICE PROVIDER UNDER THE APPLICABLE SOW."
+        },
+        {
+          "playbook_id": "ip_assignment",
+          "protection": "Formal IP Assignment",
+          "satisfied_by": "clauses.clauses[2]",
+          "source_excerpt": "Upon full payment of all fees due under an SOW, all intellectual property rights, including copyrights, in the deliverables created by the Service Provider for the Client under that SOW shall be exclusively owned by the Client."
+        },
+        {
+          "playbook_id": "governing_law",
+          "protection": "Governing Law & Dispute Resolution",
+          "satisfied_by": "clauses.clauses[6]",
+          "source_excerpt": "This Agreement shall be governed by and construed in accordance with the laws of England and Wales."
+        },
+        {
+          "playbook_id": "payment_on_termination",
+          "protection": "Payment for Completed Work on Termination for Cause",
+          "satisfied_by": "clauses.clauses[2]",
+          "source_excerpt": "Upon full payment of all fees due under an SOW, all intellectual property rights, including copyrights, in the deliverables created by the Service Provider for the Client under that SOW shall be exclusively owned by the Client."
+        }
+      ],
+      "protection_score": 48,
+      "most_urgent": ["late_payment", "kill_fee", "acceptance_criteria"]
+    },
+
+    "recommendations": {
+      "input_completeness": {
+        "risks_received": true,
+        "missing_protections_received": true,
+        "is_partial": false
+      },
+      "must_have_changes": [
+        {
+          "issue": "Fill in the payment term placeholder",
+          "current_language": "Unless otherwise agreed, payment for services shall be made within [Number] days of receipt of the Service Provider's invoice.",
+          "current_language_source": "financial.payment_schedule[0].source_excerpt",
+          "proposed_change": "Unless otherwise agreed, payment for services shall be made within fourteen (14) days of receipt of the Service Provider's invoice.",
+          "alternative_options": [
+            {
+              "option": "7 days net",
+              "pros": "Faster payment, lower cash flow risk for a 2-week project",
+              "cons": "Client may push back — 7 days is tight for corporate payment processing"
+            },
+            {
+              "option": "30 days net",
+              "pros": "Standard corporate terms, easy for Client to agree to",
+              "cons": "For a 2-week project, you'd finish work and wait another 4 weeks for payment — doubling the engagement timeline from your cash flow perspective"
+            }
+          ],
+          "rationale": "This is not optional. The contract currently has no payment deadline. The '[Number]' placeholder must be filled before signing. 14 days balances prompt payment with corporate processing reality.",
+          "grounded_in": {
+            "risk_references": ["Payment term is undefined — unfilled placeholder"],
+            "protection_references": []
+          },
+          "negotiation_difficulty": "EASY"
+        },
+        {
+          "issue": "Add pro-rata payment on termination for convenience",
+          "current_language": "Either Party may terminate this Agreement for convenience by providing thirty (30) days' written notice to the other Party.",
+          "current_language_source": "clauses.clauses[0].source_excerpt",
+          "proposed_change": "Either Party may terminate this Agreement for convenience by providing thirty (30) days' written notice to the other Party. Upon termination for convenience by the Client, the Client shall pay the Service Provider for all work completed under the active SOW to the date of termination, calculated on a pro-rata basis relative to the total SOW fee, within 14 days of the termination effective date. The Service Provider shall deliver all work product completed to date within 7 days of the termination effective date.",
+          "alternative_options": [
+            {
+              "option": "Pro-rata payment only, no kill fee",
+              "pros": "Fair and straightforward. Client pays for what they received.",
+              "cons": "No deterrent against late-stage cancellation. Doesn't compensate for opportunity cost."
+            }
+          ],
+          "rationale": "The 30-day notice period is generous, but without a payment-on-termination clause, the Service Provider could complete 80% of a SOW and receive nothing if the Client terminates before formal completion.",
+          "grounded_in": {
+            "risk_references": ["No compensation for work-in-progress upon termination for convenience"],
+            "protection_references": ["kill_fee"]
+          },
+          "negotiation_difficulty": "MODERATE"
+        }
+      ],
+      "important_changes": [
+        {
+          "issue": "Add late payment interest",
+          "current_language": "Unless otherwise agreed, payment for services shall be made within [Number] days of receipt of the Service Provider's invoice.",
+          "proposed_change": "Invoices not paid within the agreed payment term shall accrue interest at a rate of 1.5% per month (18% per annum) on the outstanding balance, in addition to any rights available under the Late Payment of Commercial Debts (Interest) Act 1998.",
+          "rationale": "UK law (Late Payment of Commercial Debts Act) already provides a statutory right to interest on late B2B payments. Including it in the contract makes it explicit and easier to enforce.",
+          "grounded_in": {
+            "risk_references": ["No late payment penalties"],
+            "protection_references": ["late_payment"]
+          },
+          "priority": "HIGH"
+        },
+        {
+          "issue": "Add default acceptance criteria and revision limits to MSA",
+          "current_language": "The detailed scope of work for each project undertaken under this Agreement shall be defined in separate Statements of Work (\"SOWs\").",
+          "proposed_change": "Add to the MSA as a default: 'Unless otherwise specified in the applicable SOW, the Client shall review each deliverable within 5 business days. Deliverables not rejected with specific, written reasons within this period shall be deemed accepted. Each deliverable includes up to 2 rounds of revisions, where a round is one consolidated set of feedback.'",
+          "rationale": "Setting defaults in the MSA prevents the issue from being silently omitted in future SOWs. Individual SOWs can override these defaults if needed.",
+          "grounded_in": {
+            "risk_references": ["No acceptance criteria or review process for deliverables"],
+            "protection_references": ["acceptance_criteria"]
+          },
+          "priority": "HIGH"
+        },
+        {
+          "issue": "Consider adding a tiered dispute resolution for small claims",
+          "current_language": "Any dispute, controversy, or claim arising out of or relating to this Agreement, or the breach, termination, or invalidity thereof, shall be settled by arbitration in London, United Kingdom, in accordance with the rules of the London Court of International Arbitration (LCIA).",
+          "proposed_change": "For disputes involving amounts less than £10,000, the Parties shall first attempt resolution through good-faith negotiation for 30 days, then mediation through a mutually agreed mediator. LCIA arbitration shall apply only to disputes exceeding £10,000. Mediation and negotiation may be conducted remotely via video conference.",
+          "rationale": "LCIA arbitration costs would exceed the value of most individual SOWs. A tiered approach makes dispute resolution practical for small claims while preserving LCIA for major disputes.",
+          "grounded_in": {
+            "risk_references": ["Dispute resolution is disproportionately expensive relative to contract value"],
+            "protection_references": []
+          },
+          "priority": "MEDIUM"
+        }
+      ],
+      "negotiation_strategy": {
+        "overall_approach": "The payment term placeholder is a documentation error, not a negotiation — it simply needs to be filled in. Lead with that as a housekeeping fix, then package the termination payment clause as mutual fairness. The late payment interest clause is strengthened by pointing to existing UK statutory rights under the Late Payment of Commercial Debts Act.",
+        "priority_order": [
+          "Fill payment term placeholder (mandatory, not negotiable — the contract is incomplete without it)",
+          "Pro-rata payment on termination (highest financial impact)",
+          "Late payment interest (UK statutory backing makes this easy to justify)",
+          "Default acceptance criteria in MSA (protects both parties for all future SOWs)",
+          "Tiered dispute resolution (nice-to-have, reduces future friction)"
+        ],
+        "concession_strategy": "The payment term and termination payment are non-negotiable for a functional contract. If the Client pushes back on late payment interest, reference the UK statutory right. For acceptance criteria, frame it as Client protection too — 'this ensures we both agree on what done looks like.' Concede on dispute resolution tiering if needed — it's a lower-priority improvement.",
+        "walk_away_triggers": [
+          "Client refuses to fill the payment term placeholder",
+          "Client refuses any form of payment upon termination for work already completed"
+        ]
+      },
+      "overall_recommendation": "NEGOTIATE",
+      "recommendation_confidence": "HIGH"
+    }
+  },
+
+  "workflow": {
+    "phases": [
+      {
+        "name": "Project Setup & Alignment",
+        "start_date": "2026-04-03",
+        "end_date": "2026-04-04",
+        "duration": "2 days",
+        "basis": "suggested",
+        "basis_source": null,
+        "deliverables": [],
+        "milestones": ["milestone_1"],
+        "tasks": [
+          {
+            "name": "Kickoff alignment call",
+            "duration": "1 hour",
+            "assignee": "Service Provider",
+            "deliverable_id": null,
+            "dependencies": [],
+            "basis": "suggested",
+            "basis_source": null
+          },
+          {
+            "name": "Collect existing design system, brand assets, and current page screenshots",
+            "duration": "1 day",
+            "assignee": "Client",
+            "deliverable_id": null,
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from obligations: Client must 'provide timely access to necessary information and resources required by the Service Provider'"
+          },
+          {
+            "name": "Review existing Contract Details page, identify pain points and improvement areas",
+            "duration": "0.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from scope: redesign implies analysis of current state before proposing new design"
+          },
+          {
+            "name": "Define specific deliverable list and success criteria for this SOW",
+            "duration": "0.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": null,
+            "dependencies": [],
+            "basis": "suggested",
+            "basis_source": null
+          }
+        ]
+      },
+      {
+        "name": "Wireframing & Layout Exploration",
+        "start_date": "2026-04-05",
+        "end_date": "2026-04-09",
+        "duration": "3 days",
+        "basis": "inferred",
+        "basis_source": "Inferred from deliverable types listed in Section 2: 'wireframes, mockups, prototypes, design specifications, and final UI assets'",
+        "deliverables": [],
+        "milestones": [],
+        "tasks": [
+          {
+            "name": "Create wireframes for Contract Details page — key states and layouts",
+            "duration": "1.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from Section 2 deliverable types: 'wireframes'"
+          },
+          {
+            "name": "Create wireframes for Analysis page — data visualization and risk display",
+            "duration": "1.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from scope: 'Contract Details and analysis page' — two distinct page views"
+          },
+          {
+            "name": "Client review of wireframes",
+            "duration": "1 day",
+            "assignee": "Client",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "suggested",
+            "basis_source": null
+          }
+        ]
+      },
+      {
+        "name": "High-Fidelity UI Design",
+        "start_date": "2026-04-10",
+        "end_date": "2026-04-14",
+        "duration": "3 days",
+        "basis": "inferred",
+        "basis_source": "Inferred from deliverable types: 'mockups' and 'final UI assets', and scope focus on 'visually appealing' redesign",
+        "deliverables": [],
+        "milestones": [],
+        "tasks": [
+          {
+            "name": "Design high-fidelity mockups — Contract Details page",
+            "duration": "1.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from Section 2 deliverable types: 'mockups' and 'final UI assets'"
+          },
+          {
+            "name": "Design high-fidelity mockups — Analysis page",
+            "duration": "1.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from scope: 'Contract Details and analysis page'"
+          },
+          {
+            "name": "Client review of high-fidelity designs",
+            "duration": "1 day",
+            "assignee": "Client",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "suggested",
+            "basis_source": null
+          }
+        ]
+      },
+      {
+        "name": "Refinement & Final Delivery",
+        "start_date": "2026-04-15",
+        "end_date": "2026-04-17",
+        "duration": "3 days",
+        "basis": "inferred",
+        "basis_source": "Inferred from 2-week deadline (April 17) minus design phases — remaining time allocated to refinement and handoff",
+        "deliverables": ["deliverable_1"],
+        "milestones": ["milestone_2"],
+        "tasks": [
+          {
+            "name": "Apply Client feedback from design review",
+            "duration": "1 day",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from 'professional and workmanlike manner' warranty and standard design process"
+          },
+          {
+            "name": "Prepare design specifications and documentation",
+            "duration": "0.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from Section 2 deliverable types: 'design specifications'"
+          },
+          {
+            "name": "Export and package final UI assets",
+            "duration": "0.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "inferred",
+            "basis_source": "Inferred from Section 2 deliverable types: 'final UI assets'"
+          },
+          {
+            "name": "Final delivery and handoff to Client",
+            "duration": "0.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": "deliverable_1",
+            "dependencies": [],
+            "basis": "extracted",
+            "basis_source": "obligations.deliverables[0] — due 2026-04-17"
+          },
+          {
+            "name": "Submit invoice (Invoice #040307)",
+            "duration": "0.5 days",
+            "assignee": "Service Provider",
+            "deliverable_id": null,
+            "dependencies": [],
+            "basis": "extracted",
+            "basis_source": "financial.payment_schedule[0] — payment triggered by invoice submission"
+          }
+        ]
+      },
+      {
+        "name": "Payment & Closure",
+        "start_date": "2026-04-17",
+        "end_date": null,
+        "duration": "Undefined — payment term placeholder not filled",
+        "basis": "extracted",
+        "basis_source": "financial.payment_schedule[0]",
+        "deliverables": [],
+        "milestones": [],
+        "tasks": [
+          {
+            "name": "Client processes payment of ₦300,000",
+            "duration": "Undefined ([Number] days from invoice)",
+            "assignee": "Client",
+            "deliverable_id": null,
+            "dependencies": [],
+            "basis": "extracted",
+            "basis_source": "financial.payment_schedule[0] — 'within [Number] days of receipt of invoice'",
+            "flags": ["INCOMPLETE_TERM"]
+          },
+          {
+            "name": "IP rights transfer upon full payment",
+            "duration": "Automatic upon payment",
+            "assignee": "Client",
+            "deliverable_id": null,
+            "dependencies": [],
+            "basis": "extracted",
+            "basis_source": "clauses.clauses[2] — IP transfers upon full payment"
+          }
+        ]
+      }
+    ],
+    "critical_path": ["deliverable_1"],
+    "critical_path_basis": "extracted",
+    "resource_requirements": [
+      "Access to Fivani's current SaaS application and existing design system",
+      "Access to Fivani's brand guidelines and component library",
+      "Design tool access (Figma or equivalent)",
+      "Stakeholder availability for feedback at wireframe and design review stages"
+    ],
+    "automation_opportunities": {
+      "recurring_tasks": [],
+      "notification_points": [
+        {
+          "event": "Project start — ensure Client has provided access to necessary resources",
+          "date": "2026-04-03",
+          "notify": ["client"],
+          "basis": "inferred"
+        },
+        {
+          "event": "Wireframe review due — Client feedback needed to stay on timeline",
+          "date": "2026-04-09",
+          "notify": ["client"],
+          "basis": "suggested"
+        },
+        {
+          "event": "Design review due — Client feedback needed before refinement",
+          "date": "2026-04-14",
+          "notify": ["client"],
+          "basis": "suggested"
+        },
+        {
+          "event": "Project deadline — all deliverables due",
+          "date": "2026-04-17",
+          "notify": ["client", "team"],
+          "basis": "extracted"
+        },
+        {
+          "event": "Invoice submitted — payment tracking begins",
+          "date": "2026-04-17",
+          "notify": ["team"],
+          "basis": "extracted"
+        }
+      ],
+      "approval_workflows": [
+        {
+          "deliverable": "deliverable_1",
+          "approver": "Client (Norman ODEH, Fivani LTD)",
+          "basis": "inferred"
+        }
+      ]
+    },
+    "workflow_metadata": {
+      "extracted_count": 5,
+      "inferred_count": 11,
+      "suggested_count": 5,
+      "contractual_coverage": 0.24
+    }
+  },
+
+  "intelligence": {
+
+    "executive_summary": "This is a ₦300,000 two-week UI redesign engagement with a well-structured MSA but a critical documentation gap: the payment term is literally undefined (an unfilled '[Number] days' placeholder). The contract has strong legal scaffolding (liability cap, mutual indemnification, governing law, IP protection) but weak operational mechanics (no acceptance criteria, no revision limits, no scope change process, no deliverable-specific breakdown). The Service Provider bears 100% of the financial risk — all work is completed before any payment is triggered, and there is no contractual deadline for when that payment arrives. The tight 2-week timeline means delays in Client feedback directly compress design quality or push past the deadline.",
+
+    "contract_health": {
+      "overall_score": 48,
+      "legal_framework_score": 72,
+      "operational_clarity_score": 28,
+      "financial_protection_score": 30,
+      "summary": "Strong legal foundation, weak operational details. The MSA is well-drafted for governing terms but the initial SOW lacks the specificity needed for smooth execution."
+    },
+
+    "critical_flags": [
+      {
+        "flag": "INCOMPLETE_CONTRACT",
+        "field": "financial.payment_schedule[0].source_excerpt",
+        "description": "Payment term placeholder '[Number] days' is unfilled. This contract is technically incomplete.",
+        "action_required": "Must be resolved before signing. Recommend 14 days net.",
+        "severity": "CRITICAL"
+      },
+      {
+        "flag": "NO_DELIVERABLE_BREAKDOWN",
+        "field": "obligations.deliverables",
+        "description": "Only one deliverable listed: 'Contract Details and Analysis Page — UI Redesign'. No breakdown into wireframes, mockups, specs, or final assets. No definition of what 'done' means.",
+        "action_required": "Create a detailed deliverables list in the SOW before starting work. Define exactly what screens, states, and assets will be delivered.",
+        "severity": "HIGH"
+      },
+      {
+        "flag": "100_PERCENT_BACK_LOADED",
+        "field": "financial.payment_structure",
+        "description": "Full payment is due after all work is complete. Service Provider bears 100% of financial risk for 2 weeks.",
+        "action_required": "Consider requesting 50% upfront for the initial SOW. For future SOWs under this MSA, establish a milestone payment structure.",
+        "severity": "HIGH"
+      }
+    ],
+
+    "risk_mitigations": [
+      {
+        "risk_title": "Payment term is undefined — unfilled placeholder",
+        "risk_severity": "CRITICAL",
+        "mitigation_strategy": "This is not a negotiation — it's a documentation fix. Send a message: 'I noticed the payment term in Section 4.2 has a placeholder. Can we set this to 14 days net?' This should be resolved in a single email exchange.",
+        "fallback_if_not_negotiated": "If for some reason the Client won't fill the placeholder, do NOT proceed. A contract with no payment deadline is not a contract — it's a wish.",
+        "effort": "LOW",
+        "timing": "Before signing"
+      },
+      {
+        "risk_title": "No compensation for work-in-progress upon termination for convenience",
+        "risk_severity": "HIGH",
+        "mitigation_strategy": "Propose adding one sentence to Section 3.1: 'Upon termination for convenience, the Client shall pay for all work completed to the termination date on a pro-rata basis within 14 days.' Frame it as mutual fairness — the 30-day notice period already shows good faith.",
+        "fallback_if_not_negotiated": "If the Client won't add termination compensation, structure your work so that the highest-value deliverables (final UI assets, design specs) come last. Deliver wireframes and exploration early — lower value, lower risk. Hold final assets until payment for completed work is agreed.",
+        "effort": "LOW",
+        "timing": "Before signing"
+      },
+      {
+        "risk_title": "No acceptance criteria or review process for deliverables",
+        "risk_severity": "HIGH",
+        "mitigation_strategy": "Add default acceptance terms to the MSA: '5 business days to review, 2 revision rounds, deemed acceptance if no response.' Alternatively, define these in a simple SOW addendum for the initial project.",
+        "fallback_if_not_negotiated": "Create an informal process: at each deliverable handoff, email 'Please review by [date]. If I don't hear back by [date], I'll proceed to the next phase.' This creates a paper trail of implied acceptance even without contractual backing.",
+        "effort": "LOW",
+        "timing": "Both — contractual fix before signing, operational workaround during execution"
+      },
+      {
+        "risk_title": "Dispute resolution is disproportionately expensive relative to contract value",
+        "risk_severity": "HIGH",
+        "mitigation_strategy": "Propose a tiered approach: negotiation → mediation (remote) → LCIA only for claims above £10,000. For a ₦300,000 contract, this makes disputes actually resolvable.",
+        "fallback_if_not_negotiated": "Accept the LCIA clause but recognize that it effectively means neither party will pursue formal disputes for small amounts. Your real protections are the IP clause (don't transfer until paid) and the relationship — maintain professionalism and documentation throughout.",
+        "effort": "MEDIUM",
+        "timing": "Before signing"
+      },
+      {
+        "risk_title": "Deliverable scope for initial project is vaguely defined",
+        "risk_severity": "MEDIUM",
+        "mitigation_strategy": "Before starting work, send a written scope confirmation: 'To confirm, the deliverables for the initial SOW (Invoice 040307) are: [list]. The following are NOT included: [list]. Please confirm.' Get written acknowledgment.",
+        "fallback_if_not_negotiated": "Document your understanding of scope in the kickoff meeting notes. Share the notes with the Client. If scope disputes arise later, these notes serve as evidence of the agreed interpretation.",
+        "effort": "LOW",
+        "timing": "Immediately after signing, before starting work"
+      },
+      {
+        "risk_title": "100% post-delivery payment structure",
+        "risk_severity": "MEDIUM",
+        "mitigation_strategy": "Request a 50/50 split: 50% upon signing, 50% upon delivery. For a 2-week project, this is reasonable and standard. Frame it as covering your time commitment.",
+        "fallback_if_not_negotiated": "Accept the full-on-completion structure but maintain IP leverage: deliver preview versions (watermarked, view-only) until payment clears. The contract explicitly conditions IP transfer on full payment — use this.",
+        "effort": "LOW",
+        "timing": "Before signing"
+      }
+    ],
+
+    "bottlenecks": [
+      {
+        "location": "Client resource access at project start",
+        "description": "The Service Provider needs access to Fivani's existing SaaS application, design system, and brand assets before meaningful design work can begin. The contract requires the Client to provide 'timely access' but defines no timeline.",
+        "impact": "Every day of delayed access compresses the 2-week timeline. If access arrives on day 3, the Service Provider has 9 working days instead of 10 to deliver a 2-week project.",
+        "trigger_signal": "Design system, brand assets, or application access not received by end of day 1.",
+        "mitigation": "Send a pre-start checklist on the day of signing: 'To begin work on April 3, I'll need: (1) Figma access or design system files, (2) current page screenshots/Loom recording, (3) brand guidelines. Can you share these by April 2?'",
+        "severity": "HIGH"
+      },
+      {
+        "location": "Wireframe feedback window (end of Week 1)",
+        "description": "The project has exactly one natural feedback checkpoint: wireframe review at the end of Week 1. If Client feedback is delayed, the Service Provider must either start high-fidelity work on unvalidated wireframes (risk of rework) or wait (risk of missing the deadline).",
+        "impact": "A 2-day feedback delay at the wireframe stage either pushes the project deadline by 2 days or forces the Service Provider to begin high-fidelity design on unconfirmed layouts — any direction change then costs 1-2 days of rework.",
+        "trigger_signal": "No wireframe feedback within 24 hours of delivery.",
+        "mitigation": "When delivering wireframes, include a clear deadline: 'Wireframes attached. I need feedback by [date] to stay on track for the April 17 deadline. If I don't hear back by [date], I'll proceed with the current direction.'",
+        "severity": "HIGH"
+      },
+      {
+        "location": "Design feedback window (mid Week 2)",
+        "description": "High-fidelity design feedback is the most subjective checkpoint. Unlike wireframes (structural, relatively objective), visual design involves preferences, brand interpretation, and aesthetic judgment. This is where revision spirals begin.",
+        "impact": "Each round of design feedback and revision costs 1 day minimum. With only 3 days between design completion and the project deadline, there is room for exactly 1 feedback round before the deadline is at risk.",
+        "trigger_signal": "Client feedback is vague ('I don't like it'), non-specific, or involves fundamentally different direction from wireframes.",
+        "mitigation": "Before starting high-fidelity design, share 2-3 visual direction options (mood boards or style tiles). Get explicit buy-in on direction first. Present 2 concepts at delivery to give Client a sense of choice. Include rationale for every design decision.",
+        "severity": "HIGH"
+      },
+      {
+        "location": "Payment collection after delivery",
+        "description": "The final bottleneck is payment. The invoice triggers after delivery, but with no defined payment term, the Client has no contractual deadline. The IP clause (transfer upon full payment) is the only leverage.",
+        "impact": "The Service Provider has completed all work and delivered assets. Their leverage is limited to withholding source files (if preview-only delivery was used) or the IP non-transfer argument.",
+        "trigger_signal": "Invoice not acknowledged within 3 business days of submission.",
+        "mitigation": "Submit invoice simultaneously with final delivery. Include a clear payment date: 'Invoice 040307 — ₦300,000 due by [date].' Follow up on day 3, day 7, and day 14.",
+        "severity": "MEDIUM"
+      }
+    ],
+
+    "cash_flow_analysis": {
+      "total_contract_value": 300000,
+      "currency": "NGN",
+      "payment_events": [
+        {
+          "event": "Contract signed — no upfront payment",
+          "amount": 0,
+          "timing": "2026-04-03",
+          "cumulative_paid": 0,
+          "cumulative_work_value": 0,
+          "exposure": 0,
+          "note": "Zero collected at start. Service Provider begins work with no financial commitment from Client."
+        },
+        {
+          "event": "End of Week 1 — wireframes and exploration complete",
+          "amount": 0,
+          "timing": "2026-04-09",
+          "cumulative_paid": 0,
+          "cumulative_work_value": 150000,
+          "exposure": 150000,
+          "note": "50% of work complete. ₦150,000 of value delivered. Zero paid. Exposure is building."
+        },
+        {
+          "event": "End of Week 2 — all deliverables complete",
+          "amount": 0,
+          "timing": "2026-04-17",
+          "cumulative_paid": 0,
+          "cumulative_work_value": 300000,
+          "exposure": 300000,
+          "note": "MAXIMUM EXPOSURE. 100% of work complete. Zero paid. Service Provider is fully dependent on Client's willingness to pay."
+        },
+        {
+          "event": "Invoice submitted",
+          "amount": 0,
+          "timing": "2026-04-17",
+          "cumulative_paid": 0,
+          "cumulative_work_value": 300000,
+          "exposure": 300000,
+          "note": "Invoice triggers payment clock. But the 'clock' has no defined duration ([Number] days placeholder)."
+        },
+        {
+          "event": "Payment received",
+          "amount": 300000,
+          "timing": "Unknown — payment term undefined",
+          "cumulative_paid": 300000,
+          "cumulative_work_value": 300000,
+          "exposure": 0,
+          "note": "Paid in full. IP rights transfer. Exposure resolved."
+        }
+      ],
+      "max_exposure": {
+        "amount": 300000,
+        "percentage_of_total": 100,
+        "occurs_at": "Project completion — before any payment",
+        "duration_at_risk": "From day 1 through payment receipt. Minimum 14 days. Potentially indefinite due to undefined payment term."
+      },
+      "cash_flow_risk_level": "HIGH",
+      "recommendation": "Request 50% upfront (₦150,000 on signing, ₦150,000 on delivery). This halves maximum exposure and ensures the Client has financial skin in the game from day 1. At minimum, fill the payment term placeholder with '14 days' so there is at least a deadline."
+    },
+
+    "dependency_risks": [
+      {
+        "dependency": "Client feedback at wireframe and design review",
+        "type": "external",
+        "fragility": "HIGH",
+        "description": "Two critical feedback points in 2 weeks. Each requires Client availability and decisiveness. No contractual SLA on feedback turnaround.",
+        "affected_deliverables": ["deliverable_1"],
+        "worst_case": "Client delays both reviews by 3 days each. 10-working-day project becomes 16 working days. Deadline missed by 4 days with no contractual consequence for the Client.",
+        "early_warning": "Client doesn't respond to wireframe delivery within 24 hours.",
+        "mitigation": "Set expectations at kickoff: '2-week timeline is tight. I need feedback within 24-48 hours at each review point to stay on track. Can we schedule 30-minute review calls at end of Week 1 and mid-Week 2?'"
+      },
+      {
+        "dependency": "Access to Fivani's design system and application",
+        "type": "external",
+        "fragility": "MEDIUM",
+        "description": "The redesign must be consistent with Fivani's existing brand and component system. Without access, the Service Provider designs in a vacuum.",
+        "affected_deliverables": ["deliverable_1"],
+        "worst_case": "Service Provider designs based on public screenshots or assumptions. Client rejects design direction because it doesn't match their internal design system. Rework costs 2-3 days.",
+        "early_warning": "Assets not shared by end of day 1.",
+        "mitigation": "Pre-start request: 'Please share Figma/design system access, brand colors, typography, and component library before April 3 so I can hit the ground running.'"
+      },
+      {
+        "dependency": "SOW scope clarity",
+        "type": "internal",
+        "fragility": "HIGH",
+        "description": "The initial SOW is described in one sentence: 'redesign of the Contract Details and analysis page.' No screen list, no state definitions, no interaction requirements. Both parties may have different expectations.",
+        "affected_deliverables": ["deliverable_1"],
+        "worst_case": "Service Provider delivers static mockups of 2 screens. Client expected responsive variants, hover states, loading states, empty states, error states, and interactive prototype. Scope gap becomes visible at final delivery — too late to resolve within timeline.",
+        "early_warning": "Client mentions specific screens, states, or interactions not discussed during kickoff.",
+        "mitigation": "Day 1 action: create and share a written scope document listing every screen and state to be designed. Get explicit written confirmation before starting design work."
+      }
+    ],
+
+    "leverage_analysis": {
+      "description": "Your leverage trajectory in this engagement — where you have power and where you don't.",
+      "leverage_points": [
+        {
+          "phase": "Pre-signing",
+          "leverage": "HIGH",
+          "reason": "You haven't committed any time. The Client wants your services. This is the only moment to negotiate contract terms.",
+          "action": "Fill the payment term placeholder. Add termination compensation. Request 50% upfront. Every term you don't negotiate now is permanent."
+        },
+        {
+          "phase": "Week 1 (Wireframing)",
+          "leverage": "MEDIUM",
+          "reason": "Work has begun but the Client hasn't seen high-value output yet. They could potentially find another designer. Your investment is low.",
+          "action": "Establish communication patterns. Get scope confirmation in writing. Set feedback expectations."
+        },
+        {
+          "phase": "Week 2 (High-Fidelity Design)",
+          "leverage": "MEDIUM-HIGH",
+          "reason": "You have context, research, and wireframe decisions that a replacement designer wouldn't have. Switching cost is significant — the Client would lose a week and need to brief someone new.",
+          "action": "If scope creep starts, address it now. You have enough leverage to push back on out-of-scope requests."
+        },
+        {
+          "phase": "Post-delivery, pre-payment",
+          "leverage": "LOW",
+          "reason": "You've completed all work. Your only leverage is the IP clause (ownership transfers upon full payment) and your professional relationship.",
+          "action": "Do NOT deliver source files until payment clears. Deliver watermarked previews or view-only Figma links for final review. The IP clause is your enforcement mechanism."
+        }
+      ]
+    },
+
+    "early_warning_indicators": [
+      {
+        "signal": "Client doesn't provide design system access by end of day 1",
+        "what_it_means": "Resource availability issue. May indicate the Client doesn't have an organized design system, or internal approvals are needed to share access. Either way, it compresses your timeline.",
+        "recommended_action": "Send a direct follow-up: 'To stay on schedule, I need [specific items] by tomorrow. If access requires internal approval, could you share screenshots or exports as a temporary measure?'"
+      },
+      {
+        "signal": "Client's wireframe feedback includes requests for new features or pages not in scope",
+        "what_it_means": "Scope creep starting early. If it happens at wireframes (lowest-stakes checkpoint), it will accelerate at design review.",
+        "recommended_action": "Acknowledge enthusiastically, then classify: 'Great ideas — some of those fall outside the current SOW (Invoice 040307). Want me to note them for a follow-up SOW? For this round, I'll focus on the Contract Details and Analysis page redesign.'"
+      },
+      {
+        "signal": "Feedback on wireframes is vague or contradictory",
+        "what_it_means": "Multiple internal stakeholders with different opinions, or the Client hasn't fully defined what they want. This will get worse at design review where preferences are more subjective.",
+        "recommended_action": "Request a 15-minute call: 'I want to make sure I interpret the feedback correctly. Can we jump on a quick call to walk through the wireframes together?' Identify the decision-maker and get explicit sign-off before proceeding."
+      },
+      {
+        "signal": "Client introduces additional reviewers or decision-makers after project starts",
+        "what_it_means": "Decision-making authority is being diffused. More reviewers = more opinions = more revision rounds = timeline pressure.",
+        "recommended_action": "Welcome them but clarify the process: 'Happy to include [name]'s perspective. To keep us on the 2-week timeline, can we consolidate all feedback into a single round? And can you confirm who has final approval authority?'"
+      },
+      {
+        "signal": "Payment term placeholder is not filled before signing",
+        "what_it_means": "The contract is incomplete. Both parties are exposed. This is not an ambiguity — it's an error that makes the payment clause unenforceable.",
+        "recommended_action": "Do not sign until the placeholder is filled. This is a non-negotiable precondition, not a preference."
+      }
+    ],
+
+    "contingency_playbook": [
+      {
+        "scenario": "Client delays wireframe feedback past 48 hours",
+        "likelihood": "MEDIUM",
+        "trigger": "No response 48 hours after wireframe delivery",
+        "response_steps": [
+          "Hour 48: Send follow-up email referencing the April 17 deadline and requesting feedback by [specific date]",
+          "Hour 72: Send a more direct note: 'The design phase is blocked until wireframe feedback is received. Each day of delay reduces the time available for high-fidelity design and refinement.'",
+          "Day 5: Escalate: 'I'd like to proceed to keep us on timeline. If I don't receive feedback by [date], I'll move forward with the current wireframe direction.'"
+        ],
+        "financial_impact": "No direct cost, but each day of delay either compresses quality or extends the timeline. A 3-day delay in a 2-week project is a 30% schedule reduction."
+      },
+      {
+        "scenario": "Client requests fundamental design direction change at high-fidelity review",
+        "likelihood": "MEDIUM",
+        "trigger": "Client feedback requires restarting the visual design from a different conceptual direction",
+        "response_steps": [
+          "Acknowledge: 'I understand this direction isn't landing. Let me ask some clarifying questions to understand your vision better.'",
+          "Assess scope: 'A fundamental direction change at this stage would require [X days] of additional work. We have two options: (1) extend the timeline by [X days], or (2) scope the change as a follow-up SOW.'",
+          "If within timeline: 'I can pivot the direction and deliver by [new date]. This uses both revision rounds. Any additional changes after this will need a separate agreement.'",
+          "If outside timeline: 'This is larger than a revision — it's a new design approach. I recommend we capture the new direction in a brief addendum to the SOW with adjusted timeline and scope.'"
+        ],
+        "financial_impact": "A fundamental pivot costs 2-3 days of rework. In a 2-week project, that's 25-30% of total effort — ₦75,000-90,000 of uncompensated work if absorbed without a scope adjustment."
+      },
+      {
+        "scenario": "Client doesn't pay after final delivery",
+        "likelihood": "LOW",
+        "trigger": "Invoice not paid within 14 days of submission (assuming placeholder is filled to 14 days)",
+        "response_steps": [
+          "Day 1 post-due: Send payment reminder referencing the invoice number and amount",
+          "Day 7 post-due: Send formal notice: 'Invoice 040307 is now 7 days past due. Per our agreement, intellectual property rights have not transferred as payment remains outstanding.'",
+          "Day 14 post-due: Send final demand: 'If payment is not received within 7 days, I will engage the dispute resolution process outlined in Section 10 of our Agreement.'",
+          "Day 21 post-due: Initiate good-faith negotiation per the agreement. For a ₦300,000 claim, LCIA arbitration is impractical — focus on mediation or direct resolution.",
+          "Do NOT deliver source files, Figma ownership transfer, or additional support until payment clears"
+        ],
+        "financial_impact": "₦300,000 at risk. IP clause is primary leverage — designs remain the Service Provider's property until paid. Practical enforcement of LCIA arbitration is prohibitively expensive for this amount."
+      },
+      {
+        "scenario": "Scope creep throughout the project",
+        "likelihood": "HIGH",
+        "trigger": "Cumulative out-of-scope requests exceed 20% of original scope",
+        "response_steps": [
+          "Track every out-of-scope request in a running log with date and description",
+          "For each request: 'That's a great addition but falls outside our current SOW. I can include it for ₦X as a change order, or we can add it to a follow-up project.'",
+          "At midpoint (end of Week 1): review the scope log. If requests are accumulating, send a summary: 'Here's what's been requested beyond the original scope. Want me to draft a supplemental SOW for these items?'",
+          "Never start out-of-scope work without written agreement. An email 'yes, go ahead' counts. A verbal 'sure' does not."
+        ],
+        "financial_impact": "Uncapped. In design projects, scope creep typically adds 20-40% to effort. On a ₦300,000 / 2-week project, that's ₦60,000-120,000 of uncompensated work."
+      }
+    ],
+
+    "phase_intelligence": [
+      {
+        "phase": "Pre-Start (Before April 3)",
+        "week": "Pre-project",
+        "key_risks": ["Incomplete contract (payment term placeholder)", "Unclear deliverable scope"],
+        "key_actions": [
+          "Get the '[Number] days' payment term filled — suggest 14 days",
+          "Create a detailed deliverable list and get written confirmation",
+          "Request design system access, brand assets, and application access",
+          "Confirm who has approval authority for deliverables",
+          "Send pre-start checklist to Client"
+        ],
+        "payment_status": "₦0 received. 100% at risk.",
+        "leverage_position": "HIGH — you haven't committed time yet. Best moment to negotiate."
+      },
+      {
+        "phase": "Phase 1: Setup & Wireframing",
+        "week": "Week 1 (April 3-9)",
+        "key_risks": ["Resource access delay", "Scope misalignment", "Client feedback delay on wireframes"],
+        "key_actions": [
+          "Day 1: Kickoff call. Confirm scope, timeline, feedback schedule.",
+          "Day 1-2: Review existing page, audit current design system.",
+          "Day 3-5: Create wireframes for Contract Details and Analysis pages.",
+          "Day 5: Deliver wireframes with explicit feedback deadline (24-48 hours).",
+          "Watch for: Is the Client responsive? Is feedback specific? Are new stakeholders appearing?"
+        ],
+        "payment_status": "₦0 received. ₦150,000 of work delivered. Exposure: ₦150,000.",
+        "leverage_position": "MEDIUM — you've invested time but haven't produced irreplaceable output yet."
+      },
+      {
+        "phase": "Phase 2: High-Fidelity Design",
+        "week": "Week 2, first half (April 10-14)",
+        "key_risks": ["Design direction disagreement", "Revision spiral", "Scope creep via 'just add this one thing'"],
+        "key_actions": [
+          "Before starting: confirm wireframe direction is approved.",
+          "Day 1-3: Create high-fidelity mockups for both pages.",
+          "Day 3: Deliver designs for review with 24-hour feedback window.",
+          "If scope creep: 'That's outside the current SOW. I can add it as a change order.'",
+          "Watch for: vague feedback, contradictory requests, new reviewers."
+        ],
+        "payment_status": "₦0 received. ₦225,000 of work delivered. Exposure: ₦225,000.",
+        "leverage_position": "MEDIUM-HIGH — Client is invested. Switching cost is high. Use this if scope issues arise."
+      },
+      {
+        "phase": "Phase 3: Refinement & Delivery",
+        "week": "Week 2, second half (April 15-17)",
+        "key_risks": ["Last-minute direction change", "Deliverable acceptance ambiguity", "Payment delay"],
+        "key_actions": [
+          "Day 1: Apply feedback, refine designs.",
+          "Day 2: Prepare specs, documentation, final assets.",
+          "Day 3 (April 17): Final delivery. Submit invoice simultaneously.",
+          "Deliver preview versions first. Hold source files until payment confirmation.",
+          "Watch for: 'just one more change' after final delivery."
+        ],
+        "payment_status": "₦0 received. ₦300,000 of work delivered. MAXIMUM EXPOSURE: ₦300,000.",
+        "leverage_position": "DECLINING — once files are delivered, leverage drops to IP clause only."
+      },
+      {
+        "phase": "Phase 4: Payment & Closure",
+        "week": "Post-delivery (April 17+)",
+        "key_risks": ["Payment delay", "Undefined payment term", "Post-delivery revision requests"],
+        "key_actions": [
+          "Submit invoice on delivery day with clear due date.",
+          "Follow up: Day 3, Day 7, Day 14 if unpaid.",
+          "Do NOT transfer Figma ownership or source files until payment clears.",
+          "Any post-delivery revision request is out of scope — document and quote separately.",
+          "Once paid: transfer IP, share source files, close project."
+        ],
+        "payment_status": "₦0 → ₦300,000. Timeline: undefined until payment term is filled.",
+        "leverage_position": "LOW — IP clause is your only contractual leverage. Relationship and professionalism matter most here."
+      }
+    ]
+  },
+
+  "scores": {
+    "overall_score": 48,
+    "risk_score": 38,
+    "protection_score": 48,
+    "financial_clarity_score": 35,
+    "timeline_clarity_score": 62,
+    "obligation_clarity_score": 30,
+    "scoring_notes": "Strong legal framework (liability cap, indemnification, governing law) offset by critical operational gaps (undefined payment term, no deliverable breakdown, no acceptance criteria, 100% back-loaded payment). Financial clarity severely impacted by the unfilled placeholder."
+  },
+
+  "confidence": {
+    "level": "HIGH",
+    "score": 86,
+    "disclaimers": [
+      "The initial SOW scope is described in one sentence. The engine's workflow phases are primarily inferred from standard design process — the contract does not define specific phases or milestones beyond start date and 2-week duration."
+    ],
+    "breakdown": {
+      "grounding": 92,
+      "cross_reference": 90,
+      "agent_quality": 80,
+      "extraction_completeness": 100
+    }
+  },
+
+  "processing": {
+    "total_duration_ms": 16840,
+    "stage_durations": {
+      "text_extraction_ms": 980,
+      "detection_ms": 1320,
+      "chunking_ms": 8,
+      "parallel_extraction_ms": 4960,
+      "merge_and_grounding_ms": 520,
+      "cross_reference_ms": 38,
+      "tier_3a_risk_analysis_ms": 4450,
+      "tier_3a_quality_gate_ms": 7,
+      "tier_3b_recommendation_ms": 3620,
+      "tier_3b_quality_gate_ms": 5,
+      "workflow_generation_ms": 1890,
+      "scoring_and_assembly_ms": 280,
+      "pipeline_confidence_ms": 10
+    },
+    "cost": {
+      "total_usd": 0.091,
+      "by_tier": {
+        "detection": 0.001,
+        "extraction": 0.008,
+        "risk_analysis": 0.038,
+        "recommendation": 0.029,
+        "workflow": 0.003,
+        "grounding_verification": 0.000,
+        "quality_evaluation": 0.012
+      },
+      "cost_tier": "normal"
+    },
+    "agents": {
+      "total_called": 10,
+      "succeeded": 10,
+      "failed": 0,
+      "retried": 0,
+      "chunks_processed": 1,
+      "bounded_reruns": 0
+    },
+    "models_used": {
+      "gpt-4o-mini": ["detection", "party_extraction", "financial_extraction", "clause_extraction", "timeline_extraction", "obligation_extraction", "workflow_generation"],
+      "gpt-4o": ["risk_detection", "missing_protections", "recommendation"]
+    }
+  }
+}

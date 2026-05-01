@@ -1,0 +1,28 @@
+{
+  "$schema": "https://fivani.example.com/schemas/contracts-manifest.v1.json",
+  "version": 1,
+  "contracts": [
+    {
+      "id": "fivani-israel",
+      "label": "Fivani × Israel UI",
+      "client": "Fivani LTD",
+      "provider": "Israel Ajala",
+      "status": "active",
+      "phase": "Post-delivery · Awaiting payment",
+      "outstanding": "₦300,000",
+      "lastUpdated": "2026-04-25T10:00:00Z",
+      "contractUrl": "/contracts/fivani-israel.json"
+    },
+    {
+      "id": "acme-studio",
+      "label": "Acme × Studio North",
+      "client": "Acme Holdings Inc.",
+      "provider": "Studio North LLC",
+      "status": "active",
+      "phase": "In progress · Discovery",
+      "outstanding": "$60,000",
+      "lastUpdated": "2026-04-12T09:00:00Z",
+      "contractUrl": "/contracts/acme-studio.json"
+    }
+  ]
+}

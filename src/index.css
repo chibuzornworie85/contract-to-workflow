@@ -1,0 +1,343 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Fonts (Inter / Fraunces / JetBrains Mono) are loaded via <link> in index.html. */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    /* Fonts */
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Fraunces', ui-serif, Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+    /* HiFi palette — kept verbatim so the existing design renders 1:1 */
+    --color-canvas: #f4f5f7;
+    --color-ink: #0f172a;
+    --color-ink-soft: #334155;
+    --color-ink-muted: #64748b;
+    --color-ink-faint: #94a3b8;
+    --color-s100: #f1f5f9;
+    --color-s200: #e2e8f0;
+    --color-s300: #cbd5e1;
+
+    --color-brand-50: #eff3ff;
+    --color-brand-100: #dce4ff;
+    --color-brand-400: #4a6dff;
+    --color-brand-500: #1e54ff;
+    --color-brand-600: #1847e0;
+    --color-brand-700: #163cbd;
+
+    --color-caution-50: #fff8e5;
+    --color-caution-100: #ffeec0;
+    --color-caution-400: #ffb547;
+    --color-caution-500: #f59e0b;
+    --color-caution-700: #9a5b05;
+
+    --color-danger-50: #fdecec;
+    --color-danger-100: #fbd5d5;
+    --color-danger-200: #f3a6a6;
+    --color-danger-400: #dc3545;
+    --color-danger-500: #c62026;
+
+    --color-success-50: #e7f8ee;
+    --color-success-100: #c6efd6;
+    --color-success-400: #16a34a;
+    --color-success-500: #117c39;
+
+    --shadow-soft: 0 1px 3px rgba(15, 23, 42, .06), 0 1px 2px rgba(15, 23, 42, .04);
+    --shadow-card: 0 10px 30px -15px rgba(15, 23, 42, .18);
+
+    /* shadcn theme tokens (preserved from init) */
+    --font-heading: var(--font-display);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+    body {
+        @apply bg-canvas text-ink;
+        font-family: var(--font-sans);
+        font-size: 14px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        font-feature-settings: "cv11", "ss01";
+    }
+    html {
+        @apply font-sans;
+    }
+
+    /* ── Global focus-visible ring ────────────────────────────────────
+       Every interactive element that doesn't already declare a
+       focus-visible style gets a brand-coloured ring. Components that
+       override (`focus-visible:...` on the element itself) win.        */
+    :where(button, [role="button"], [role="tab"], [role="menuitem"],
+           [role="menuitemradio"], [role="checkbox"], [role="option"],
+           a, summary):focus-visible {
+        outline: 2px solid var(--color-brand-500);
+        outline-offset: 2px;
+        border-radius: 6px;
+    }
+}
+
+/* ── REDUCED MOTION — respect user OS preference ─────────────────── */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ── PRINT — hide chrome, expand all tab panels, add memo header/footer ── */
+@media print {
+    @page {
+        margin: 18mm 14mm 16mm 14mm;
+        /* Memo footer with engagement context. Browsers ignore these in some
+           older versions, but every modern engine respects @page margin boxes. */
+        @bottom-left {
+            content: "Generated by Fivani · Engagements, executed.";
+            font-family: 'Inter', sans-serif;
+            font-size: 8pt;
+            color: #64748b;
+        }
+        @bottom-right {
+            content: counter(page) " / " counter(pages);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 8pt;
+            color: #64748b;
+        }
+        @top-right {
+            content: attr(data-print-engagement);
+            font-family: 'Inter', sans-serif;
+            font-size: 8pt;
+            color: #64748b;
+        }
+    }
+    body {
+        background: #fff !important;
+        font-size: 11pt;
+        line-height: 1.45;
+    }
+    /* In-flow print memo block — appears once at the very top of the printed
+       artifact. JS sets `data-print-title` and `data-print-meta` on <body>
+       just before invoking `window.print()` so the values stay accurate. */
+    body::before {
+        content: attr(data-print-title);
+        display: block;
+        font-family: 'Fraunces', serif;
+        font-size: 14pt;
+        font-weight: 800;
+        color: #0f172a;
+        margin-bottom: 4pt;
+    }
+    body::after {
+        content: attr(data-print-meta);
+        display: block;
+        font-family: 'Inter', sans-serif;
+        font-size: 9pt;
+        color: #64748b;
+        border-top: 1px solid #e2e8f0;
+        margin-top: 12pt;
+        padding-top: 6pt;
+    }
+
+    /* hide app chrome and overlays that don't belong on paper */
+    header, /* topbar */
+    aside,  /* sidebar + plan-tab phase aside */
+    nav,    /* breadcrumb */
+    [role="tablist"],
+    [role="dialog"],
+    [data-slot="sheet-content"],
+    [data-slot="dropdown-menu-content"],
+    [data-slot="tooltip-content"],
+    [data-sonner-toaster],
+    button[aria-haspopup] {
+        display: none !important;
+    }
+    main {
+        padding: 0 !important;
+    }
+
+    /* expand the layout; drop the centering max-width */
+    .mx-auto {
+        max-width: none !important;
+        margin: 0 !important;
+    }
+
+    /* show every tab panel, page-break before each */
+    [role="tabpanel"] {
+        display: block !important;
+        page-break-before: always;
+    }
+    [role="tabpanel"]:first-of-type {
+        page-break-before: auto;
+    }
+
+    /* Hero card on paper: keep the headline number prominent, drop chrome */
+    [data-tour="hero-number"] {
+        font-size: 22pt !important;
+        line-height: 1.1 !important;
+    }
+    main > section:first-of-type {
+        box-shadow: none !important;
+        padding: 12pt 16pt !important;
+        page-break-after: avoid;
+    }
+    main > section:first-of-type button,
+    main > section:first-of-type [role="button"] {
+        display: none !important;
+    }
+
+    /* drop card shadows and avoid mid-card breaks */
+    [data-slot="card"] {
+        box-shadow: none !important;
+        ring-width: 0 !important;
+        border: 1px solid #d4d4d8 !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    /* section headings stick to their content */
+    section h3,
+    section h4,
+    section header {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    /* keep table rows + ladder/list rows together where possible */
+    tr,
+    li {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    /* Tame the engine analyzer footer */
+    .font-mono {
+        font-size: 9pt !important;
+    }
+}
+
+/* ── 1-PAGE PRINT MODE — fits the most-essential summary onto a single page ── */
+@media print {
+    body[data-print-mode="summary"] [role="tabpanel"]:not([data-print-keep="true"]) {
+        display: none !important;
+    }
+    body[data-print-mode="summary"] [data-print-keep="true"] section:not([data-print-keep="true"]),
+    body[data-print-mode="summary"] [data-print-keep="true"] [data-print-skip="true"] {
+        display: none !important;
+    }
+}
